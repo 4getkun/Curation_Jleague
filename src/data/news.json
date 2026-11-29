@@ -1,7 +1,236 @@
 {
-  "generatedAt": "2026-11-29T09:37:32.550Z",
-  "count": 621,
+  "generatedAt": "2026-11-29T18:23:00.638Z",
+  "count": 626,
   "items": [
+    {
+      "title": "【広島】FA坂倉将吾がロッテ移籍を決断、森下に続き球団では19年ぶり同一年複数FA移籍に(日刊スポーツ)",
+      "summary": "広島からFA権を行使していた坂倉将吾捕手（28）がロッテへの移籍を決断したことが29日、分かった。広島にとっては森下に続く主力流出となった。【イラスト】来季のロッテ予想スタメン 坂倉は日大三から16年",
+      "link": "https://news.yahoo.co.jp/articles/6f372d1011cb9b531318400bc57826762c560af9?source=rss",
+      "pubDate": "2026-11-29T16:00:00.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "sanfrecce"
+      ],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/6f372d1011cb9b531318400bc57826762c560af9?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Jリーグ｜順位表・試合日程・結果・移籍情報・得点ランキング・アシストランキング【2026/27】",
+      "summary": "Jリーグ2026/27シーズンの最新順位、試合日程・結果、得点・アシストランキング、移籍情報をまとめる。J1全38節・380試合を掲載し、試合終了後はスコア、得点者、順位を随時更新する。 J.LEAGUE 2026/27 […]",
+      "link": "https://www.footballchannel.jp/2026/11/29/post1003398/",
+      "pubDate": "2026-11-29T13:24:27.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/11/29/post1003398/"
+        }
+      ]
+    },
+    {
+      "title": "【横浜】二田理央、公式戦5試合連発「次の試合も自分らしくやっていきたい」チームは13戦無敗(日刊スポーツ)",
+      "summary": "＜明治安田J1：横浜1－1東京＞◇29日◇第17節◇日産ス 横浜F・マリノスのFW二田理央（23）が公式戦5試合連続ゴールを決めた。 0－0の前半13分、MF近藤からパスを受けると、迷うことなく右足を",
+      "link": "https://news.yahoo.co.jp/articles/aaf528f6e2959d837f83e78c0b49c123055dd635?source=rss",
+      "pubDate": "2026-11-29T13:20:30.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "marinos"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/aaf528f6e2959d837f83e78c0b49c123055dd635?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【東京】生命線にするCBからの縦パス封じられる 稲村隼翔「不完全燃焼というかもっとできた」(日刊スポーツ)",
+      "summary": "＜明治安田J1：横浜1－1東京＞◇29日◇第17節◇日産ス FC東京がクラブ新記録の16試合連続無敗とした。アウェーで横浜と1－1のドロー。勝利は逃したものの、追いついて勝ち点1を積み上げた。【写真】",
+      "link": "https://news.yahoo.co.jp/articles/327f1ed9b38c96b2a6c0b8e31d9faa8a003179b4?source=rss",
+      "pubDate": "2026-11-29T12:34:33.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "fc-tokyo"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/327f1ed9b38c96b2a6c0b8e31d9faa8a003179b4?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【町田】黒田監督「お察しいただければ」東京Ｖに快勝も負傷者続出ベンチ９人枠６人しか埋まらず(日刊スポーツ)",
+      "summary": "＜明治安田J1：町田4－1東京V＞◇29日◇1次リーグ第17節◇町田Gスタ J1町田が過酷日程の中で東京Vに4－1と快勝し、3位に浮上した。カンボジアでのACL2スバイリエン戦（0－2）から中2日。2",
+      "link": "https://news.yahoo.co.jp/articles/d61b7a97c5bb70b68b1350169e9e6b304099c782?source=rss",
+      "pubDate": "2026-11-29T12:17:11.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "zelvia",
+        "verdy"
+      ],
+      "topics": [
+        "injury"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/d61b7a97c5bb70b68b1350169e9e6b304099c782?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【東京V】相馬監督1－4完敗も光見えた「何人かの選手に火がついた、この状況を何とかしたい」(日刊スポーツ)",
+      "summary": "＜明治安田J1：町田4－1東京V＞◇29日◇第17節◇町田Gスタ 東京ヴェルディは再び18位と降格圏に転落した。【写真】町田に敗れた東京Vの選手たち 立ち上がりから町田のサイド攻撃についていけず、警戒",
+      "link": "https://news.yahoo.co.jp/articles/95498989255a392230298db6571cc8c87f6db2da?source=rss",
+      "pubDate": "2026-11-29T12:01:14.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "verdy"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/95498989255a392230298db6571cc8c87f6db2da?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【鹿島】試合中に大旗投げ込む違反行為の鹿島サポーター１名に無期限入場禁止処分(日刊スポーツ)",
+      "summary": "サッカーJ1鹿島アントラーズは29日、違反行為をしたサポーター1名に無期限入場禁止処分を下したことを発表した。 前日28日にメルカリスタジアムで行われたホームファジアーノ岡山戦（1－1）で、鹿島サポー",
+      "link": "https://news.yahoo.co.jp/articles/3edb9dbd81140c7700a90d44e724c6c10b9bbea3?source=rss",
+      "pubDate": "2026-11-29T11:50:25.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "antlers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/3edb9dbd81140c7700a90d44e724c6c10b9bbea3?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "鹿島アントラーズ、サポーター1名を無期限入場禁止処分。岡山戦で大旗を投げ込む危険行為",
+      "summary": "鹿島アントラーズは29日、前日28日にメルカリスタジアムで開催された2026/27明治安田J1リーグ第17節のファジアーノ岡山戦で、違反行為を行ったサポーター1名を処分したと発表した。",
+      "link": "https://www.footballchannel.jp/2026/11/29/post1059911/",
+      "pubDate": "2026-11-29T11:34:25.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "antlers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/11/29/post1059911/"
+        }
+      ]
+    },
+    {
+      "title": "J1降格圏に再び転落「何も言うことはないです」 日程有利も大敗…古巣対決で「頭でっかちに」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/687945",
+      "pubDate": "2026-11-29T11:28:43.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/687945"
+        }
+      ]
+    },
+    {
+      "title": "黒田監督が警鐘「選手たちを壊すためのレギュレーション」 アウェーACL帰国から中1日「あってはいけない」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/687934",
+      "pubDate": "2026-11-29T10:58:45.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/687934"
+        }
+      ]
+    },
+    {
+      "title": "【J1暫定順位表】下位グループで動き！ 水戸が8連敗→3連勝で13位に、ガンバ大阪が5戦ぶり白星！町田は“東京クラシック”で4発快勝し3位に",
+      "summary": "2026/27明治安田J1リーグ第17節の5試合が29日に行われた。",
+      "link": "https://www.footballchannel.jp/2026/11/29/post1059905/",
+      "pubDate": "2026-11-29T10:26:34.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "hollyhock",
+        "gamba",
+        "zelvia"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/11/29/post1059905/"
+        }
+      ]
+    },
+    {
+      "title": "J1最新順位、上位も下位も大混戦 残留争いが白熱…13位から降格圏の勝ち点差はわずか「4」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/687928",
+      "pubDate": "2026-11-29T10:24:30.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/687928"
+        }
+      ]
+    },
     {
       "title": "【横浜FM】二田理央が一心不乱の豪快ゴール！ 公式戦5試合連続弾も「もっとチームを勝たせたい」とギラギラ(サッカーマガジンWeb)",
       "summary": "11月29日の明治安田J1リーグ第17節で、横浜F・マリノスは首位のFC東京に先制しながら、1-1のドローで終えた。ゴールを決めたのは二田理央。これで公式戦5試合連続ゴールと絶好調で、この日の一発は「",
@@ -174,6 +403,23 @@
           "name": "FOOTBALL ZONE",
           "sourceId": "football-zone",
           "link": "https://www.football-zone.net/archives/687904"
+        }
+      ]
+    },
+    {
+      "title": "磐田vs栃木C スタメン発表",
+      "summary": "[11.29 J2第20節](ヤマハ)※14:00開始主審:中井敏博[ジュビロ磐田]先発GK 16 牲川歩見DF 2 ダニーロDF 4 松原后DF 15 ユーリ・ララMF 6 金子大毅MF 8 為田大貴MF 14 小原基樹MF 18 井上潮…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?464196-464196-fl",
+      "pubDate": "2026-11-29T03:56:01.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?464196-464196-fl"
         }
       ]
     },
@@ -380,26 +626,6 @@
           "name": "Yahoo!ニュース スポーツ",
           "sourceId": "yahoo-sports",
           "link": "https://news.yahoo.co.jp/articles/025348328ab6ddbaa1bdcd0fad94b32ceaaa2d2f?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "鹿島vs岡山 試合記録",
-      "summary": "【J1第17節】(メルスタ)鹿島 1-1(前半0-0)岡山[鹿]植田直通(65分)[岡]オウンゴール(90分+1)[鹿]津久井佳祐(88分)、鬼木達(90分+5)[岡]藤田息吹(11分)、オベルダン(37分)、ナ・サンホ(51分)観衆:24…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?464128-464128-fl",
-      "pubDate": "2026-11-28T13:20:01.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [
-        "antlers",
-        "fagiano"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?464128-464128-fl"
         }
       ]
     },
@@ -11844,139 +12070,6 @@
           "name": "Yahoo!ニュース スポーツ",
           "sourceId": "yahoo-sports",
           "link": "https://news.yahoo.co.jp/articles/a16c267c96b12021ee419014cea24c7b66a8083e?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "鹿島がサポーター12人に入場禁止処分…柏戦でビジターゲートに接近、1人は無期限入場禁止(ゲキサカ)",
-      "summary": "鹿島アントラーズは30日、24日にホームで開催したJ1リーグ第12節の柏レイソル戦で、サポーターによる違反行為が確認されたとして、計12人に入場禁止処分を科したことを発表した。 クラブによると、試合開",
-      "link": "https://news.yahoo.co.jp/articles/c6c1ee607b51cc76f8932aa462b044583b7899d5?source=rss",
-      "pubDate": "2026-10-30T14:22:02.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "antlers"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/c6c1ee607b51cc76f8932aa462b044583b7899d5?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "J1鹿島、柏戦での会場運営妨害で鹿島サポーター12人処分 ビジターゲート接近指示や居座り、緩衝帯侵入…「観戦ルール周知を徹底してまいります」(中日スポーツ)",
-      "summary": "サッカーのJ1鹿島は30日、リーグ第12節のホーム・柏戦（メルカリスタジアム）で、会場運営を妨害した鹿島サポーター1人を無期限入場禁止、立ち入り禁止エリアへ侵入した1人をホームゲーム2試合の入場禁止、",
-      "link": "https://news.yahoo.co.jp/articles/31f3536df2686b4557ea156b6e466b67d732e5af?source=rss",
-      "pubDate": "2026-10-30T13:44:52.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "antlers"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/31f3536df2686b4557ea156b6e466b67d732e5af?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【Jリーグ】鹿島サポーター12人に入場禁止処分、1人は無期限 柏戦でビジターゲート接近などの違反行為(スポーティングニュース日本版)",
-      "summary": "10月30日、J1の鹿島アントラーズは、24日にメルカリスタジアムで開催された明治安田J1リーグ第12節、柏レイソル戦で違反行為を行った鹿島サポーター12人に対し、入場禁止処分を科したことを発表した。",
-      "link": "https://news.yahoo.co.jp/articles/949dba495a3d3ac9a647466e873b911fb8096e2f?source=rss",
-      "pubDate": "2026-10-30T13:36:56.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "antlers"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/949dba495a3d3ac9a647466e873b911fb8096e2f?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【競輪】十文字悠真が次元の違うスピード披露 ２班昇格決定も目標は初Ｖ／名古屋ミッド(日刊スポーツ)",
-      "summary": "＜名古屋競輪：ミッドナイト競輪＞◇F2◇初日◇30日 予選2Rは127期の佐藤魁皇が突っ張って先行したが、2角から踏み込んだ同期の十文字悠真（24＝福島）が、次元の違うスピードで後続をちぎって一気にま",
-      "link": "https://news.yahoo.co.jp/articles/fa905197e2ef8f0f548887b23030b8120b9564bd?source=rss",
-      "pubDate": "2026-10-30T13:24:55.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "grampus"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/fa905197e2ef8f0f548887b23030b8120b9564bd?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【鹿島】24日柏戦で違反行為サポーター12人の処分決定 試合後柏側ゲートが一時封鎖(日刊スポーツ)",
-      "summary": "鹿島アントラーズは30日、J1第12節のホーム柏レイソル戦（24日）で、サポーターによる違反行為が認められ、12人を処分すると発表した。【一覧】Ｊ１・順位表 クラブは「柏レイソルの関係者・サポーターの",
-      "link": "https://news.yahoo.co.jp/articles/98d251e2619095185dbb014f4062fc1c46155a13?source=rss",
-      "pubDate": "2026-10-30T13:17:59.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "antlers"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/98d251e2619095185dbb014f4062fc1c46155a13?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "鹿島アントラーズ、柏レイソル戦でのサポーター違反行為で12名を処分。無期限入場禁止も",
-      "summary": "鹿島アントラーズは30日、10月24日にメルカリスタジアムで開催された明治安田J1リーグ第12節の柏レイソル戦で発生したサポーターの違反行為について、当該者12名への処分を発表した。",
-      "link": "https://www.footballchannel.jp/2026/10/30/post1043160/",
-      "pubDate": "2026-10-30T12:49:13.000Z",
-      "source": "フットボールチャンネル",
-      "sourceId": "footballchannel",
-      "teams": [
-        "antlers"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "フットボールチャンネル",
-          "sourceId": "footballchannel",
-          "link": "https://www.footballchannel.jp/2026/10/30/post1043160/"
-        }
-      ]
-    },
-    {
-      "title": "J1鹿島、サポーター12人の処分を発表 柏戦での違反行為を確認…1人が無期限入場禁止に",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/681783",
-      "pubDate": "2026-10-30T12:43:00.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [
-        "antlers"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/681783"
         }
       ]
     }
