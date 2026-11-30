@@ -1,7 +1,111 @@
 {
-  "generatedAt": "2026-11-29T18:23:00.638Z",
-  "count": 626,
+  "generatedAt": "2026-11-30T00:33:56.158Z",
+  "count": 628,
   "items": [
+    {
+      "title": "【ヤフコメで話題】「森保一氏の指導力とJリーグ復帰への期待」「代表監督経験者のクラブ采配に注目」 - 森保氏の今後のキャリアに関する議論(Yahoo!ニュース オリジナル THE PAGE)",
+      "summary": "森保一氏の今後のキャリアについて、Yahoo!ニュースのコメント欄で話題になっています。コメントでは、森保氏が日本代表監督として強豪国相手に実績を残したことや、Jリーグでの指導経験を評価する声が見られ",
+      "link": "https://news.yahoo.co.jp/articles/771934db2e38d11dd0cf616d053004e77898aabe?source=rss",
+      "pubDate": "2026-11-30T00:26:27.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [],
+      "topics": [
+        "national-team"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/771934db2e38d11dd0cf616d053004e77898aabe?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "ガンバ大阪に痛手。31歳のDF三浦弦太が左腓腹筋肉離れ。今季J1初出場のファジアーノ岡山戦で負傷",
+      "summary": "J1リーグのガンバ大阪は30日、31歳のDF三浦弦太が左腓腹筋肉離れで離脱することを発表した。怪我から復帰した三浦だったが、今季J1初出場の試合で、再び負傷してしまい、無念の再離脱となってしまった。クラブ公式サイトで伝えられている。",
+      "link": "https://www.footballchannel.jp/2026/11/30/post1059958/",
+      "pubDate": "2026-11-30T00:20:56.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "gamba",
+        "fagiano"
+      ],
+      "topics": [
+        "injury"
+      ],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/11/30/post1059958/"
+        },
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/e2c6c6f34d56a4bc98a04c2db267b8b8080493c8?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "二田理央の公式戦5試合連続ゴールで横浜FMが先制も古巣対決のFC東京・仲川輝人が貴重な同点弾！激しい戦いはドロー決着に ｜ Jリーグ(DAZN News)",
+      "summary": "【国内サッカー レビュー】明治安田J1リーグは11月28日から29日にかけて第17節が開催。日産スタジアムで開催された横浜F・マリノスとFC東京の一戦は、二田理央と仲川輝人のゴールで1-1の引き分けに",
+      "link": "https://news.yahoo.co.jp/articles/1976e10260f072b87a00b02940c3aa5a630dc762?source=rss",
+      "pubDate": "2026-11-29T23:51:02.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "marinos",
+        "fc-tokyo"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/1976e10260f072b87a00b02940c3aa5a630dc762?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "J1最新順位、水戸が8連敗から怒涛の3連勝で暫定13位浮上 G大阪も降格圏脱出、首位FC東京は16戦無敗",
+      "summary": "明治安田J1リーグ第17節の全10試合が29日までに行われた。首位FC東京と横浜F・マリノスの無敗クラブ同士の直接対決は引き分けに終わった。一方、下位では水戸ホーリーホックが8連敗から一転して3連勝を飾り、暫定13位まで浮上。ガンバ大阪も2…",
+      "link": "https://www.footballchannel.jp/2026/11/30/post1059945/",
+      "pubDate": "2026-11-29T22:03:38.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "hollyhock",
+        "gamba",
+        "fc-tokyo"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/11/30/post1059945/"
+        }
+      ]
+    },
+    {
+      "title": "20試合を消化…J1昇格争いが大混戦 首位新潟と2位富山は3差…上位陣が勝ち点差わずかで接近",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/687948",
+      "pubDate": "2026-11-29T20:40:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/687948"
+        }
+      ]
+    },
     {
       "title": "【広島】FA坂倉将吾がロッテ移籍を決断、森下に続き球団では19年ぶり同一年複数FA移籍に(日刊スポーツ)",
       "summary": "広島からFA権を行使していた坂倉将吾捕手（28）がロッテへの移籍を決断したことが29日、分かった。広島にとっては森下に続く主力流出となった。【イラスト】来季のロッテ予想スタメン 坂倉は日大三から16年",
@@ -177,7 +281,7 @@
       ]
     },
     {
-      "title": "黒田監督が警鐘「選手たちを壊すためのレギュレーション」 アウェーACL帰国から中1日「あってはいけない」",
+      "title": "黒田監督が訴え「選手たちを壊すためのレギュレーション」 アウェーACL帰国から中1日「あってはいけない」",
       "summary": "",
       "link": "https://www.football-zone.net/archives/687934",
       "pubDate": "2026-11-29T10:58:45.000Z",
@@ -407,10 +511,10 @@
       ]
     },
     {
-      "title": "磐田vs栃木C スタメン発表",
-      "summary": "[11.29 J2第20節](ヤマハ)※14:00開始主審:中井敏博[ジュビロ磐田]先発GK 16 牲川歩見DF 2 ダニーロDF 4 松原后DF 15 ユーリ・ララMF 6 金子大毅MF 8 為田大貴MF 14 小原基樹MF 18 井上潮…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?464196-464196-fl",
-      "pubDate": "2026-11-29T03:56:01.000Z",
+      "title": "鹿児島vs讃岐 スタメン発表",
+      "summary": "[11.29 J3第20節](白波スタ)※14:00開始主審:上田隆生[鹿児島ユナイテッドFC]先発GK 31 坂田大樹DF 5 山田裕翔DF 27 川島功奨DF 35 江川慶城DF 44 青木義孝MF 2 嵯峨理久MF 8 藤村慶太MF…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?464205-464205-fl",
+      "pubDate": "2026-11-29T04:08:01.000Z",
       "source": "ゲキサカ（国内サッカー）",
       "sourceId": "gekisaka-domestic",
       "teams": [],
@@ -419,7 +523,7 @@
         {
           "name": "ゲキサカ（国内サッカー）",
           "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?464196-464196-fl"
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?464205-464205-fl"
         }
       ]
     },
@@ -12017,59 +12121,6 @@
           "name": "日刊スポーツ（Yahoo!ニュース経由）",
           "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/c0cd5d8199ac54954db1e11f43acc90f9ce92d7e?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "Jリーグ審判員の実情「恵まれていない」 欧州と明確な差、必要な環境整備も…直面する「莫大な費用問題」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/681745",
-      "pubDate": "2026-10-30T21:40:00.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/681745"
-        }
-      ]
-    },
-    {
-      "title": "J1最下位の千葉と19位福岡が“裏天王山”、勝ち点7で並ぶ両チームが直接対決 前節白星で最下位脱出の東京Vは長崎と激突",
-      "summary": "明治安田J1リーグ2026/27シーズン第13節が10月31日と11月1日に行われる。最大の注目は、最下位のジェフユナイテッド千葉と19位アビスパ福岡による“裏天王山”だ。両チームは勝ち点7で並んでおり、降格圏周辺の順位に影響する直接対決と…",
-      "link": "https://www.footballchannel.jp/2026/10/31/post1043190/",
-      "pubDate": "2026-10-30T21:30:37.000Z",
-      "source": "フットボールチャンネル",
-      "sourceId": "footballchannel",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "フットボールチャンネル",
-          "sourceId": "footballchannel",
-          "link": "https://www.footballchannel.jp/2026/10/31/post1043190/"
-        }
-      ]
-    },
-    {
-      "title": "FC東京、悲願のJ1制覇なるか（3） 「35分間で2発」元U-21スペイン代表がラストピース!年明け以降も続くアドバンテージと「不気味な存在」(サッカー批評Web)",
-      "summary": "第12節を終えて首位争いを展開するFC東京。堅守と若手の台頭で好調を維持するチームだが、決して選手層が厚いわけではない。しかし、悲願のJリーグ初制覇へ向けて、秋口に獲得した「スペインからの刺客」が強烈",
-      "link": "https://news.yahoo.co.jp/articles/a16c267c96b12021ee419014cea24c7b66a8083e?source=rss",
-      "pubDate": "2026-10-30T20:30:34.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "fc-tokyo"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/a16c267c96b12021ee419014cea24c7b66a8083e?source=rss"
         }
       ]
     }
