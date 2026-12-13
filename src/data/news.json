@@ -1,7 +1,256 @@
 {
-  "generatedAt": "2026-12-13T01:39:33.864Z",
-  "count": 504,
+  "generatedAt": "2026-12-13T15:12:07.525Z",
+  "count": 515,
   "items": [
+    {
+      "title": "10番FW土田欣晋が今度は2発! サンフレッチェくにびき下した京都U-15、高円宮杯準々決勝は「夏のリベンジ」横浜FM Jrユースとの“再々戦”へ(ゲキサカ)",
+      "summary": "[12.13 高円宮杯2回戦 京都U-18 4-1 サンフレッチェくにびき J-GREEN堺S2]【写真】「高校3年間同じクラス」「サッカー部のチームメイト」人気芸人が空港で元日本代表DFに遭遇 高円",
+      "link": "https://news.yahoo.co.jp/articles/c5ee53f7b8f25c34151b160887a13f36acf6d54c?source=rss",
+      "pubDate": "2026-12-13T15:03:01.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "sanfrecce",
+        "marinos"
+      ],
+      "topics": [
+        "national-team"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/c5ee53f7b8f25c34151b160887a13f36acf6d54c?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Ｊ１浦和・西川周作 ７戦未勝利をＸで謝罪…逆襲への課題クリアは「選手だけでは難しい」(東スポWEB)",
+      "summary": "J1浦和の元日本代表GK西川周作（40）が13日、自身のX（旧ツイッター）を更新し、謝罪の言葉をつづった。この日のホーム・川崎戦に0―3で完敗し、サポーターからブーイングを浴び、一部はその声を上げる気",
+      "link": "https://news.yahoo.co.jp/articles/29be47383e37b5d4fbd8f661b1206b535b73f5d7?source=rss",
+      "pubDate": "2026-12-13T14:30:33.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "reds"
+      ],
+      "topics": [
+        "national-team"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/29be47383e37b5d4fbd8f661b1206b535b73f5d7?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【長崎】小さなダイナモ・鍋島暖歩が新体制のアイコンになる！「受けたらどんどん前へ」の積極性がチームを変える！(サッカーマガジンWeb)",
+      "summary": "12月13日の明治安田J1リーグ第18節で、V・ファーレン長崎は横浜F・マリノスに0-1と惜敗した。それでも、ビッグチャンスを何度も作って堂々と渡り合った。その中で、ディエゴ・ピトゥカとボランチでコン",
+      "link": "https://news.yahoo.co.jp/articles/6f5f1e73d0ba1b2b089d49a0b6d2714770300b8e?source=rss",
+      "pubDate": "2026-12-13T14:02:19.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "v-varen"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/6f5f1e73d0ba1b2b089d49a0b6d2714770300b8e?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【J3最新順位表】上位陣が足踏み＆山口が敵地で激戦を制し首位射程圏！ウインターブレイク前の順位確定",
+      "summary": "2026/27明治安田J3リーグの第22節が12月12日、13日にかけて行われ、ウインターブレイク突入前の最新順位表が確定した。首位のSC相模原がアウェイでFC大阪と1-1で引き分けた一方、2位のレノファ山口FCが敵地で高知ユナイテッドSC…",
+      "link": "https://www.footballchannel.jp/2026/12/13/post1062425/",
+      "pubDate": "2026-12-13T12:28:39.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "cerezo"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/13/post1062425/"
+        }
+      ]
+    },
+    {
+      "title": "【川崎Ｆ】GK山口瑠伊、今季初出場で好守「いい準備をしている」長谷部監督称賛 浦和を完封(日刊スポーツ)",
+      "summary": "＜明治安田J1：川崎F3－0浦和＞◇13日◇第19節◇埼玉 川崎Fが連敗を2で止め、浦和に3－0完封勝利を挙げた。前半17分にCKからDF佐々木が頭で押し込み、今季初得点で先制した。今季リーグ戦初出場",
+      "link": "https://news.yahoo.co.jp/articles/d7bbda460b04f823af6c133ad69535f7759c615b?source=rss",
+      "pubDate": "2026-12-13T12:11:16.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "frontale"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/d7bbda460b04f823af6c133ad69535f7759c615b?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【J1最新順位表】FC東京が18戦無敗で首位ターン！ 中位から残留争いも大混戦",
+      "summary": "2026/27明治安田J1リーグの第19節が12日、13日にかけて行われ、リーグ戦も折り返しを迎えた。首位を走るFC東京が白星を重ねたほか、上位追走や中位・残留争いでも激しい戦いが続いている。",
+      "link": "https://www.footballchannel.jp/2026/12/13/post1062418/",
+      "pubDate": "2026-12-13T10:45:43.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "fc-tokyo"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/13/post1062418/"
+        }
+      ]
+    },
+    {
+      "title": "「当然これを止めるつもりはない」横浜F・マリノスがクラブ最長タイのリーグ戦15試合無敗。コリカ監督が感じる確かな手応え",
+      "summary": "横浜F・マリノスは12月13日、2026/27明治安田J1リーグ第19節でV・ファーレン長崎と対戦し、1-0で勝利した。リーグ戦3試合ぶりの白星を手にし、クラブ最長タイとなる15試合無敗を達成。試合後、スティーブ・コリカ監督は選手たちの守備…",
+      "link": "https://www.footballchannel.jp/2026/12/13/post1062409/",
+      "pubDate": "2026-12-13T10:30:06.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "marinos"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/13/post1062409/"
+        }
+      ]
+    },
+    {
+      "title": "J1順位表｜明治安田J1リーグ 2026/27 最新順位",
+      "summary": "明治安田J1リーグ2026/27の最新順位表は下記の通り。勝点が同じ場合は得失点差→総得点数→当該チーム間の対戦成績（イ：勝点、ロ：得失点差、ハ：総得点数）→抽選の順で順位を決定する。",
+      "link": "https://www.footballchannel.jp/2026/12/13/post969132/",
+      "pubDate": "2026-12-13T10:15:34.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/13/post969132/"
+        }
+      ]
+    },
+    {
+      "title": "高円宮杯プレミアリーグ2027昇格4チームが決定！市立船橋、長崎U-18、セレッソ大阪U-18、静岡学園が来季の切符を獲得",
+      "summary": "高円宮杯 JFA U-18サッカープレミアリーグ 2026 プレーオフの2回戦（ブロック決勝）4試合が13日に広島県内で行われ、来季のプレミアリーグに昇格する4チームが決定した。",
+      "link": "https://www.footballchannel.jp/2026/12/13/post1062400/",
+      "pubDate": "2026-12-13T08:44:46.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "cerezo"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/13/post1062400/"
+        }
+      ]
+    },
+    {
+      "title": "J1リーグの最新順位表 19試合を終えて今季も折り返し…中位で大混戦、勝ち点4差に7チーム",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/690438",
+      "pubDate": "2026-12-13T08:35:59.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/690438"
+        }
+      ]
+    },
+    {
+      "title": "浦和に異常事態、ゴール裏サポーターが終了直後に席を立つ ブーイングよりも諦め…監督「120%僕の責任」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/690433",
+      "pubDate": "2026-12-13T08:27:44.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [
+        "reds"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/690433"
+        }
+      ]
+    },
+    {
+      "title": "浦和、川崎に0-3惨敗でリーグ7戦未勝利 ホーム開幕以来の4万人超も…根本健太が退場&3戦連続ノーゴール",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/690414",
+      "pubDate": "2026-12-13T07:58:02.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [
+        "reds",
+        "frontale"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/690414"
+        }
+      ]
+    },
+    {
+      "title": "C大阪に激震…チアゴ・アンドラーデが右足靱帯を損傷 怪我人続出で前日はベンチ入りわずか6人",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/690388",
+      "pubDate": "2026-12-13T06:23:29.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [
+        "cerezo"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/690388"
+        }
+      ]
+    },
     {
       "title": "【今日のJリーグ】12月13日の明治安田Jリーグ キックオフ時間・放送予定・対戦カードは？",
       "summary": "明治安田Jリーグは13日、J1が7試合、J2が3試合、J3が5試合開催される。キックオフ時間や放送予定、対戦カードなどは以下の通り。",
@@ -73,6 +322,25 @@
           "sourceId": "yahoo-sports",
           "link": "https://news.yahoo.co.jp/articles/c5cd6eb4070a6e934eaf0a99b8f443eba0e702ca?source=rss"
         },
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/690337"
+        }
+      ]
+    },
+    {
+      "title": "J1の最新順位が「だいぶ地獄」 G大阪が勝利で一気に変化…ファンも驚愕「本当に詰まってる」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/690337",
+      "pubDate": "2026-12-13T01:27:19.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [
+        "gamba"
+      ],
+      "topics": [],
+      "sources": [
         {
           "name": "FOOTBALL ZONE",
           "sourceId": "football-zone",
@@ -209,6 +477,26 @@
           "name": "FOOTBALL ZONE",
           "sourceId": "football-zone",
           "link": "https://www.football-zone.net/archives/690300"
+        }
+      ]
+    },
+    {
+      "title": "ジャーメイン良が2戦連続2発!!清水が0-2から大逆転、吉田監督の古巣・神戸を中2日で再び撃破",
+      "summary": "[12.12 J1第19節 清水 3-2 神戸 アイスタ] J1第19節が12日に行われ、15位の清水エスパルスがホームで4位のヴィッセル神戸に3-2で逆転勝ちした。清水はリーグ戦2試合ぶりの勝利で3戦無敗(2勝1分)。神戸は3連勝を逃した…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465039-465039-fl",
+      "pubDate": "2026-12-12T07:08:03.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [
+        "s-pulse",
+        "vissel"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465039-465039-fl"
         }
       ]
     },
@@ -519,25 +807,6 @@
           "name": "FOOTBALL ZONE",
           "sourceId": "football-zone",
           "link": "https://www.football-zone.net/archives/689944"
-        }
-      ]
-    },
-    {
-      "title": "3試合連続決勝弾の水戸DF木本恭生がJ1月間MVP! クラブ史上初のJ1での3連勝で水戸が3部門受賞",
-      "summary": "Jリーグは10日、11月度の「2026-27明治安田Jリーグ KONAMI 月間MVP」「月間ベストゴール」「月間監督賞」「月間ヤングプレーヤー賞」「月間ベストセーブ」の受賞者を発表した。 J1の月間MVPには、水戸ホーリーホックのDF木本…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?464924-464924-fl",
-      "pubDate": "2026-12-10T09:22:31.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [
-        "hollyhock"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?464924-464924-fl"
         }
       ]
     },
@@ -9571,72 +9840,6 @@
           "name": "日刊スポーツ（Yahoo!ニュース経由）",
           "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/4f43bfe9815d06a4911877e39e060d7ba4566ce8?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "ブラジル主将FWを警戒するGK鈴木彩艶、浦和GK西川のJ1新記録にも刺激「彼を追い越せるように頑張りたい」(ゲキサカ)",
-      "summary": "ブラジルの強力な攻撃陣を前に、日本代表のゴールを守るGK鈴木彩艶(アストン・ビラにとって注目のマッチアップがある。ブラジル代表のキャプテンを務めるバルセロナのFWラフィーニャとの再戦だ。【写真】森保監",
-      "link": "https://news.yahoo.co.jp/articles/169225647749f4877ffb369236760b8ba6b4aa25?source=rss",
-      "pubDate": "2026-11-13T14:24:01.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "reds"
-      ],
-      "topics": [
-        "national-team"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/169225647749f4877ffb369236760b8ba6b4aa25?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "好調FC東京がMVP＆監督賞を受賞！ 10月度のJリーグ月間表彰が発表、J1ベストゴールは鈴木章斗(フットボールチャンネル)",
-      "summary": "Jリーグは13日、2026/27明治安田Jリーグにおける10月度の「KONAMI月間MVP」「月間ベストゴール」「月間監督賞」「月間ヤングプレーヤー賞」「月間ベストセーブ」の受賞者を発表した。【動画】",
-      "link": "https://news.yahoo.co.jp/articles/8488562a41ea150271a5438d24ed2a2284e60272?source=rss",
-      "pubDate": "2026-11-13T08:00:48.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "fc-tokyo"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/8488562a41ea150271a5438d24ed2a2284e60272?source=rss"
-        },
-        {
-          "name": "フットボールチャンネル",
-          "sourceId": "footballchannel",
-          "link": "https://www.footballchannel.jp/2026/11/13/post1057178/"
-        }
-      ]
-    },
-    {
-      "title": "「なぜまだ日本代表に入っていないのか」。サンフレッチェ広島・鈴木章斗はまるでケイン。味方も絶賛する23歳の才能【英国人の視点】",
-      "summary": "「なぜまだ日本代表に入っていないのか、正直分からないよ」。サンフレッチェ広島の鈴木章斗について、チームメートのクシニ・イェンギはそう語った。23歳のアタッカーはFC町田ゼルビア戦でも攻撃の中心として躍動。巧みなポジショニングや攻撃の組み立て…",
-      "link": "https://www.footballchannel.jp/2026/11/13/post1056934/",
-      "pubDate": "2026-11-13T02:50:27.000Z",
-      "source": "フットボールチャンネル",
-      "sourceId": "footballchannel",
-      "teams": [
-        "sanfrecce"
-      ],
-      "topics": [
-        "national-team"
-      ],
-      "sources": [
-        {
-          "name": "フットボールチャンネル",
-          "sourceId": "footballchannel",
-          "link": "https://www.footballchannel.jp/2026/11/13/post1056934/"
         }
       ]
     }
