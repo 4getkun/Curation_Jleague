@@ -1,7 +1,33 @@
 {
-  "generatedAt": "2026-12-17T13:53:05.127Z",
-  "count": 556,
+  "generatedAt": "2026-12-17T18:44:51.208Z",
+  "count": 555,
   "items": [
+    {
+      "title": "ACL2決勝トーナメントの組み合わせ決定! 町田はカンボジアのプノンペン・クラウンと対戦",
+      "summary": "日本サッカー協会(JFA)は17日、2026-27シーズンのAFCチャンピオンズリーグ2(ACL2)決勝トーナメントの組み合わせが決定したことを発表した。 昨季のAFCチャンピオンズリーグエリート(ACLE)で準優勝を果たしたFC町田ゼルビ…",
+      "link": "https://web.gekisaka.jp/news/acl/detail/?465371-465371-fl",
+      "pubDate": "2026-12-17T14:21:08.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [
+        "zelvia"
+      ],
+      "topics": [
+        "national-team"
+      ],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/acl/detail/?465371-465371-fl"
+        },
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/1e659c3f619b0800f301c2623a30351acf873764?source=rss"
+        }
+      ]
+    },
     {
       "title": "ガンバ大阪が家族連れに新提案！ ホームスタジアムの「にこにこ家族ラウンジ」がリニューアル(スポーティングニュース日本版)",
       "summary": "家族でサッカー観戦に出かけたい。でも、小さな子どもを連れてのスタジアム観戦は、何かと心配が尽きないものだ。【画像】モリタにこにこ家族ラウンジ内の様子試合を最後まで楽しめるだろうか。子どもが飽きてしまわ",
@@ -1334,21 +1360,19 @@
       ]
     },
     {
-      "title": "湘南、今季21試合出場MF武田将平ら4選手の負傷を発表",
-      "summary": "湘南ベルマーレは14日、MF武田将平、FW渡邊啓吾、MF上月壮一郎、DF高橋直也の負傷を発表した。 6日のJ2リーグ第21節仙台戦で負傷した武田は左大腿二頭筋肉離れ、渡邊は右大腿二頭筋肉離れ、上月は右恥骨筋肉離れ、トレーニング中に負傷した高…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465248-465248-fl",
-      "pubDate": "2026-12-14T12:58:22.000Z",
+      "title": "岐阜、吉田恵コーチが辞任「自らの責任を重く受け止めております」",
+      "summary": "FC岐阜は14日、吉田恵コーチの辞任を発表した。 今年からコーチに就任した吉田氏はクラブを通じ、「このたび、一身上の都合により、シーズン途中でありながらチームを離れることとなりました。クラブとして重要な時期にこのような決断に至り、ファン・サ…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465251-465251-fl",
+      "pubDate": "2026-12-14T13:39:51.000Z",
       "source": "ゲキサカ（国内サッカー）",
       "sourceId": "gekisaka-domestic",
       "teams": [],
-      "topics": [
-        "injury"
-      ],
+      "topics": [],
       "sources": [
         {
           "name": "ゲキサカ（国内サッカー）",
           "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465248-465248-fl"
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465251-465251-fl"
         }
       ]
     },
@@ -5276,25 +5300,6 @@
           "name": "FOOTBALL ZONE",
           "sourceId": "football-zone",
           "link": "https://www.football-zone.net/archives/688671"
-        }
-      ]
-    },
-    {
-      "title": "女子ACL決勝Tの組み合わせ決定!! INAC神戸は準々決勝でウズベキスタンのナサフと対戦",
-      "summary": "アジアサッカー連盟(AFC)は3日、AFC女子チャンピオンズリーグ(AWCL)2026-27の決勝トーナメント組み合わせ抽選会をマレーシアのクアラルンプールで行った。日本から出場するINAC神戸レオネッサは準々決勝でナサフ(ウズベキスタン)…",
-      "link": "https://web.gekisaka.jp/news/acl/detail/?464522-464522-fl",
-      "pubDate": "2026-12-03T13:02:19.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [
-        "vissel"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/acl/detail/?464522-464522-fl"
         }
       ]
     },
@@ -10610,25 +10615,6 @@
           "name": "日刊スポーツ（Yahoo!ニュース経由）",
           "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/3e919c2b1e7dcd5261b450d8ffb1f0256143fe92?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "韓国、敵地でカタールに１－０勝利 J1清水所属の長身FWオ・セフンが頭で決勝ゴール(日刊スポーツ)",
-      "summary": "＜国際親善試合：カタール0－1韓国＞◇17日◇カタール・ドーハ 韓国は敵地でカタールを1－0で下した。前半43分にJ1清水エスパルスのFWオ・セフン（27）が先制ゴールを決め、そのまま無失点で勝ちきっ",
-      "link": "https://news.yahoo.co.jp/articles/7c94e85cad3b24ed830c09b4d19d28c3c8a8862a?source=rss",
-      "pubDate": "2026-11-17T16:15:28.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "s-pulse"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/7c94e85cad3b24ed830c09b4d19d28c3c8a8862a?source=rss"
         }
       ]
     }
