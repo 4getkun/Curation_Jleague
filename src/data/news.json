@@ -1,7 +1,196 @@
 {
-  "generatedAt": "2026-12-17T06:53:18.555Z",
-  "count": 551,
+  "generatedAt": "2026-12-17T13:53:05.127Z",
+  "count": 556,
   "items": [
+    {
+      "title": "ガンバ大阪が家族連れに新提案！ ホームスタジアムの「にこにこ家族ラウンジ」がリニューアル(スポーティングニュース日本版)",
+      "summary": "家族でサッカー観戦に出かけたい。でも、小さな子どもを連れてのスタジアム観戦は、何かと心配が尽きないものだ。【画像】モリタにこにこ家族ラウンジ内の様子試合を最後まで楽しめるだろうか。子どもが飽きてしまわ",
+      "link": "https://news.yahoo.co.jp/articles/1dc32e0f2c8b3602df93e641ec2e4fa72f950f4e?source=rss",
+      "pubDate": "2026-12-17T12:47:28.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "gamba"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/1dc32e0f2c8b3602df93e641ec2e4fa72f950f4e?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "京都２歳Ｓ勝ちのゴールデンプロミスは２・14共同通信杯を目標／有力馬情報(日刊スポーツ)",
+      "summary": "京都2歳Sを制したゴールデンプロミス（牡2、矢作）は来年2月14日東京の共同通信杯（G3、芝1800メートル）を目指す。",
+      "link": "https://news.yahoo.co.jp/articles/c66df2c1a9b8633a2ed1b3a44217c1658c958c37?source=rss",
+      "pubDate": "2026-12-17T12:07:57.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "sanga"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/c66df2c1a9b8633a2ed1b3a44217c1658c958c37?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【阪神】ドラ１榊原七斗、広島ドラ１山里宝と開幕スタメン対決だ「２人で新人王を競い合いたい」(日刊スポーツ)",
+      "summary": "“宮本武蔵ゆかりの地”からプロの世界へ。阪神ドラフト1位の榊原七斗外野手（22＝明大）が17日、兵庫・高砂市役所を表敬訪問した。【写真】榊原と山里は都倉市長から記念品もらう 同じ松陽中学校出身の広島ド",
+      "link": "https://news.yahoo.co.jp/articles/cb2ce32c10dfdf2d378e213ddacb77b9a6664145?source=rss",
+      "pubDate": "2026-12-17T10:57:59.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "sanfrecce"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/cb2ce32c10dfdf2d378e213ddacb77b9a6664145?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【広島】ドラ１山里宝「いいライバル…負けないように」同じ中学の阪神ドラ1榊原七斗が刺激に(日刊スポーツ)",
+      "summary": "広島ドラフト1位の山里宝内野手（22＝亜大）が17日、兵庫・高砂市役所を表敬訪問した。故郷の市民から受けた温かい歓迎が身に染みた。その期待に応えたい。「日本球界を代表する選手になりたいです。体が小さく",
+      "link": "https://news.yahoo.co.jp/articles/20fbf578afe731215e0e725126ec5cbb91f20d43?source=rss",
+      "pubDate": "2026-12-17T10:37:18.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "sanfrecce"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/20fbf578afe731215e0e725126ec5cbb91f20d43?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "FC町田ゼルビア、ACL2ラウンド16の相手はカンボジアのクラブに決定！ 来年2月にホーム＆アウェイで激突",
+      "summary": "アジアサッカー連盟（AFC）は17日、マレーシアのクアラルンプールで「AFCチャンピオンズリーグ2（ACL2）2026/27」ノックアウトステージの組み合わせ抽選会を実施し、FC町田ゼルビアのラウンド16の対戦カードが決定した。",
+      "link": "https://www.footballchannel.jp/2026/12/17/post1062959/",
+      "pubDate": "2026-12-17T09:27:30.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "zelvia"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/17/post1062959/"
+        }
+      ]
+    },
+    {
+      "title": "浦和レッズのレジェンド・阿部勇樹氏がユース監督を退任「今後のことはまだ決まっておりませんが、これからもサッカーを楽しみ…」",
+      "summary": "浦和レッズは17日、阿部勇樹ユース監督（45歳）が2026シーズンをもって退任することを発表した。",
+      "link": "https://www.footballchannel.jp/2026/12/17/post1062963/",
+      "pubDate": "2026-12-17T09:13:10.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "reds"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/17/post1062963/"
+        }
+      ]
+    },
+    {
+      "title": "浦和、レジェンド阿部勇樹ユース監督の退任発表 契約満了で19年間に別れ…今後は未定「チャレンジしていきたい」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/691060",
+      "pubDate": "2026-12-17T09:06:29.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [
+        "reds"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/691060"
+        }
+      ]
+    },
+    {
+      "title": "J3の2026年全日程が終了、山口が3連勝で2位浮上！ 首位相模原と勝ち点1差、FC大阪は3位後退 8位から12位までわずか2差と中位も混戦",
+      "summary": "2026/27明治安田J3リーグ第22節の全10試合が12日、13日に行われ、2026年の通常開催日程が終了した。レノファ山口FCが3連勝を飾って2位に浮上し、首位SC相模原との勝ち点差を1に縮めた。一方、中位では8位から12位までの5クラ…",
+      "link": "https://www.footballchannel.jp/2026/12/17/post1062893/",
+      "pubDate": "2026-12-17T08:05:30.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "cerezo"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/17/post1062893/"
+        }
+      ]
+    },
+    {
+      "title": "Jリーグが大学への補償金制度を新設 途中退部のプロ契約で最大1000万円…2027年7月から施行",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/691035",
+      "pubDate": "2026-12-17T07:05:01.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/691035"
+        }
+      ]
+    },
+    {
+      "title": "鹿島が早川の好守とレオ・セアラ弾で町田を撃破!! リーグ戦待望の6試合ぶり勝利(13枚)",
+      "summary": "鹿島アントラーズは16日、J1リーグ第16節でFC町田ゼルビアと対戦し1-0で勝利した。●2026-27シーズンJリーグ特集▶お笑いコンビ「ヤーレンズ」がサッカーをしゃべり倒すポッドキャスト「ボケサカ」は毎週金曜配信",
+      "link": "https://web.gekisaka.jp/photonews/jleague/detail/?465356-465356-pn",
+      "pubDate": "2026-12-17T06:38:46.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [
+        "antlers",
+        "zelvia"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/photonews/jleague/detail/?465356-465356-pn"
+        }
+      ]
+    },
     {
       "title": "【浦和】曺貴裁監督「期待に応えること。責任を持ってやっていく」堀之内SDの監督交代否定受け(日刊スポーツ)",
       "summary": "浦和レッズの曺貴裁監督（57）が17日、オンライン会見に臨んだ。 第19節を終え、7勝3分け9敗の10位で前半戦を折り返した。現在7戦未勝利。「今の順位で納得できると言う人は浦和には誰もいないし、僕も",
@@ -1145,21 +1334,21 @@
       ]
     },
     {
-      "title": "八戸、明治大MF宇水聖凌の27年加入内定を発表「感謝の気持ちを常に忘れず、プロサッカー選手としての人生をスタートします」",
-      "summary": "ヴァンラーレ八戸は14日、明治大MF宇水聖凌の27年加入内定を発表した。 宇水はクラブを通じ、以下のようにコメントしている。「2027年よりヴァンラーレ八戸に加入することになりました、明治大学の宇水聖凌です。幼い頃からの夢であったプロサッカ…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465237-465237-fl",
-      "pubDate": "2026-12-14T10:34:23.000Z",
+      "title": "湘南、今季21試合出場MF武田将平ら4選手の負傷を発表",
+      "summary": "湘南ベルマーレは14日、MF武田将平、FW渡邊啓吾、MF上月壮一郎、DF高橋直也の負傷を発表した。 6日のJ2リーグ第21節仙台戦で負傷した武田は左大腿二頭筋肉離れ、渡邊は右大腿二頭筋肉離れ、上月は右恥骨筋肉離れ、トレーニング中に負傷した高…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465248-465248-fl",
+      "pubDate": "2026-12-14T12:58:22.000Z",
       "source": "ゲキサカ（国内サッカー）",
       "sourceId": "gekisaka-domestic",
       "teams": [],
       "topics": [
-        "signing"
+        "injury"
       ],
       "sources": [
         {
           "name": "ゲキサカ（国内サッカー）",
           "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465237-465237-fl"
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465248-465248-fl"
         }
       ]
     },
@@ -2331,26 +2520,6 @@
           "name": "フットボールチャンネル",
           "sourceId": "footballchannel",
           "link": "https://www.footballchannel.jp/2026/12/10/post1061896/"
-        }
-      ]
-    },
-    {
-      "title": "勝負を決めたのは大迫勇也のJ1通算100得点目!! 神戸が広島との上位対決制し4位に浮上(16枚)",
-      "summary": "ヴィッセル神戸は6日、J1リーグ第18節でサンフレッチェ広島と対戦し1-0で勝利した。●2026-27シーズンJリーグ特集▶お笑いコンビ「ヤーレンズ」がサッカーをしゃべり倒すポッドキャスト「ボケサカ」は毎週金曜配信",
-      "link": "https://web.gekisaka.jp/photonews/jleague/detail/?464923-464923-pn",
-      "pubDate": "2026-12-10T07:01:08.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [
-        "vissel",
-        "sanfrecce"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/photonews/jleague/detail/?464923-464923-pn"
         }
       ]
     },
@@ -10460,84 +10629,6 @@
           "name": "Yahoo!ニュース スポーツ",
           "sourceId": "yahoo-sports",
           "link": "https://news.yahoo.co.jp/articles/7c94e85cad3b24ed830c09b4d19d28c3c8a8862a?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "名古屋グランパス・木村勇大「成長したところを見せたい」移籍後初のJ1古巣戦にメラメラ「勝って、点を決めて結果で示したい」(中日スポーツ)",
-      "summary": "J1名古屋グランパスのFW木村勇大（25）が17日、リーグ再開となる21日からの11月3連戦に意欲を燃やした。皮切りとなる21日の第15節は昨夏まで在籍した古巣・東京V戦で「全クラブの中で一番楽しみに",
-      "link": "https://news.yahoo.co.jp/articles/a7336a678e91154199967d622f5dfd85b21de42d?source=rss",
-      "pubDate": "2026-11-17T08:34:53.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "grampus"
-      ],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/a7336a678e91154199967d622f5dfd85b21de42d?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "東京V 松橋優安と佐古真礼が練馬区立関町北小で夢教室 松橋「好きなことを見つけて楽しんでやり続けて」(スポニチアネックス)",
-      "summary": "東京VのMF松橋優安（25）とDF佐古真礼（23）が17日、練馬区立関町北小で夢教室を開催、6年生95人とゲームや質問コーナーなどで約45分間交流した。体育館を使い、自己紹介代わりのクイズに続いて、実",
-      "link": "https://news.yahoo.co.jp/articles/6a84bea713cd10d5e573d165badd766f1661ae60?source=rss",
-      "pubDate": "2026-11-17T08:31:04.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "verdy"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/6a84bea713cd10d5e573d165badd766f1661ae60?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "Ｊ１清水が鹿島戦に向けて調整 リーグ戦４連敗中もＤＦマテウスブルネッティ「勝てば自信になる。立ち直れる」(スポーツ報知)",
-      "summary": "Ｊ１清水エスパルスは１７日、静岡市・三保グラウンドで公開練習。２０日のアウェー・鹿島戦に向けてミニゲームなどで汗を流した。【動画】横浜ＦＭの１６歳・三井寺、衝撃の開幕戦デビュー弾！ ルヴァン杯４強の強",
-      "link": "https://news.yahoo.co.jp/articles/e737f8ae9b618ebfc5a9a18d5ae980eca5a545f0?source=rss",
-      "pubDate": "2026-11-17T08:25:03.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "s-pulse"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/e737f8ae9b618ebfc5a9a18d5ae980eca5a545f0?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "筑波大２年MF大谷湊斗が川崎Ｆ内定「可能性を信じ、自分に期待しながら」29年１月に加入予定(日刊スポーツ)",
-      "summary": "筑波大は17日、同大蹴球部に所属するMF大谷湊斗（みなと、2年）が、29年1月から川崎フロンターレに加入することが内定したと発表した。【写真】川崎Ｆに内定した大谷湊斗 大阪府出身で、昌平高を経て筑波大",
-      "link": "https://news.yahoo.co.jp/articles/84c5c83ffd923d1f47e07bd8a3d156056f09692d?source=rss",
-      "pubDate": "2026-11-17T08:21:14.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "frontale"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/84c5c83ffd923d1f47e07bd8a3d156056f09692d?source=rss"
         }
       ]
     }
