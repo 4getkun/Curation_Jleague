@@ -1,7 +1,47 @@
 {
-  "generatedAt": "2026-12-17T18:44:51.208Z",
-  "count": 555,
+  "generatedAt": "2026-12-17T22:36:49.433Z",
+  "count": 557,
   "items": [
+    {
+      "title": "J1クラブが大注目！？ J2で輝きを放つ選手5人",
+      "summary": "2026/27シーズンの明治安田J2リーグでは、上のカテゴリーでの活躍にも期待を抱かせる選手たちが存在感を放っている。J1でも即戦力となり得る実力者から、今後の成長が楽しみな若き逸材まで、冬の移籍市場で注目を集めても不思議ではないタレントは…",
+      "link": "https://www.footballchannel.jp/2026/12/18/post1062921/",
+      "pubDate": "2026-12-17T21:00:11.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/18/post1062921/"
+        }
+      ]
+    },
+    {
+      "title": "【広島】全選手が契約更改終了 年俸ランキング 増減率ランキング／一覧(日刊スポーツ)",
+      "summary": "広島は、12日に全選手の契約更改を終えた。 年俸ランキング、増減率トップ5は以下の通り。（金額は推定）【写真】年俸347％アップとなったのは 【年俸】 1位 床田寛樹 2億5000万円 2位 栗林良吏",
+      "link": "https://news.yahoo.co.jp/articles/5718b049c35416820677cff1669843b0a69254e0?source=rss",
+      "pubDate": "2026-12-17T19:55:01.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "sanfrecce"
+      ],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/5718b049c35416820677cff1669843b0a69254e0?source=rss"
+        }
+      ]
+    },
     {
       "title": "ACL2決勝トーナメントの組み合わせ決定! 町田はカンボジアのプノンペン・クラウンと対戦",
       "summary": "日本サッカー協会(JFA)は17日、2026-27シーズンのAFCチャンピオンズリーグ2(ACL2)決勝トーナメントの組み合わせが決定したことを発表した。 昨季のAFCチャンピオンズリーグエリート(ACLE)で準優勝を果たしたFC町田ゼルビ…",
@@ -12,19 +52,12 @@
       "teams": [
         "zelvia"
       ],
-      "topics": [
-        "national-team"
-      ],
+      "topics": [],
       "sources": [
         {
           "name": "ゲキサカ（国内サッカー）",
           "sourceId": "gekisaka-domestic",
           "link": "https://web.gekisaka.jp/news/acl/detail/?465371-465371-fl"
-        },
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/1e659c3f619b0800f301c2623a30351acf873764?source=rss"
         }
       ]
     },
