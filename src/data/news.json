@@ -1,7 +1,66 @@
 {
-  "generatedAt": "2026-12-16T19:01:52.494Z",
-  "count": 547,
+  "generatedAt": "2026-12-17T00:58:41.526Z",
+  "count": 545,
   "items": [
+    {
+      "title": "苦闘の末に6戦ぶり勝利を掴んだ鹿島、勢いそのままに35周年記念試合、天皇杯へ!(チケットぴあ)",
+      "summary": "この白星は大きい。12月16日・メルカリスタジアムでの『2026/27明治安田J1リーグ』第16節で5戦勝ちなしだった鹿島アントラーズが10戦負けなしのFC町田ゼルビアに勝利。1か月半ぶりとなる勝点3",
+      "link": "https://news.yahoo.co.jp/articles/8f94e631a7602ac05b3f72bc6b8abd541d621744?source=rss",
+      "pubDate": "2026-12-17T00:48:45.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "antlers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/8f94e631a7602ac05b3f72bc6b8abd541d621744?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "高円宮杯U-15の8強が出そろう、夏の日本一対決は横浜FMが4発快勝 青森山田中や静岡学園中は2回戦敗退",
+      "summary": "高円宮杯 JFA 第38回全日本U-15サッカー選手権大会の2回戦全8試合が13日に行われ、ベスト8が出そろった。夏の全国大会で日本一に輝いた2チームの直接対決は、横浜F・マリノスジュニアユースが神村学園中等部に4-0で快勝。一方、青森山田…",
+      "link": "https://www.footballchannel.jp/2026/12/17/post1062876/",
+      "pubDate": "2026-12-16T21:38:24.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "marinos"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/17/post1062876/"
+        }
+      ]
+    },
+    {
+      "title": "J1最新順位、2位柏＆3位町田は揃って敗戦 G大阪が2連勝で3ランクアップ、10〜15位の6クラブが勝ち点2差の大混戦",
+      "summary": "明治安田J1リーグは16日、第16節の延期試合となる2試合が行われた。ガンバ大阪が2位柏レイソルを撃破し、今季初のリーグ戦2連勝で16位から13位に浮上。また、鹿島アントラーズも3位FC町田ゼルビアに勝利して順位を上げた。首位FC東京を追う…",
+      "link": "https://www.footballchannel.jp/2026/12/17/post1062869/",
+      "pubDate": "2026-12-16T21:26:04.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "reysol",
+        "zelvia",
+        "gamba"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/17/post1062869/"
+        }
+      ]
+    },
     {
       "title": "川崎F 来季J1でMUFG国立を“準ホーム化” 半数近くを整地で開催 U等々力改修で利用できず (スポニチアネックス)",
       "summary": "川崎Fが来季J1でMUFG国立を“準ホーム化”する見通しになっていることが16日までに分かった。 27年10月からホームスタジアムのU等々力で球技専用スタジアムへの改修工事を開始。30年3月まで利用休",
@@ -957,6 +1016,26 @@
       ]
     },
     {
+      "title": "岡山vs柏 試合記録",
+      "summary": "【J1第19節】(JFEス)岡山 0-0(前半0-0)柏[柏]山田雄士(70分)、小泉佳穂(71分)観衆:13,973人主審:上田益也├中3日で天皇杯の再戦…互いに決定機少なく岡山と柏はスコアレス決着├引き分け数リーグ最少の2位・柏、昨季か…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465114-465114-fl",
+      "pubDate": "2026-12-14T09:50:28.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [
+        "fagiano",
+        "reysol"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465114-465114-fl"
+        }
+      ]
+    },
+    {
       "title": "“横浜ダービー”は「NHK BS」で放送…天皇杯準々決勝のテレビ放送・配信カードが決定",
       "summary": "日本サッカー協会(JFA)は14日、23日に開催される天皇杯準々決勝のテレビ放送・配信カードが決定したことを発表した。 唯一、J2勢で勝ち残っている横浜FCと横浜F・マリノスが対戦する“横浜ダービー”が『NHK BS』で放送。残り3カードは…",
       "link": "https://web.gekisaka.jp/news/emperorscup/detail/?465231-465231-fl",
@@ -1105,25 +1184,6 @@
           "name": "フットボールチャンネル",
           "sourceId": "footballchannel",
           "link": "https://www.footballchannel.jp/2026/12/14/post992970/"
-        }
-      ]
-    },
-    {
-      "title": "神戸DF山川哲史が日本プロサッカー選手会副会長に就任「責任を持って取り組んでいきたい」",
-      "summary": "日本プロサッカー選手会(JPFA)は14日、ヴィッセル神戸DF山川哲史が副会長に就任することを発表した。JPFAは任期について「現任者の残任期間となるため、2027年12月に開催予定の定時総会終結時までとなります」と説明している。 山川は神…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465200-465200-fl",
-      "pubDate": "2026-12-14T04:41:38.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [
-        "vissel"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465200-465200-fl"
         }
       ]
     },
@@ -10367,97 +10427,6 @@
           "name": "FOOTBALL ZONE",
           "sourceId": "football-zone",
           "link": "https://www.football-zone.net/archives/685645"
-        }
-      ]
-    },
-    {
-      "title": "J1監督を引き抜きのサウジクラブが「深刻な財政危機」 給与未払いが発生…補強に制限と現地報道",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/685603",
-      "pubDate": "2026-11-17T00:20:00.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/685603"
-        }
-      ]
-    },
-    {
-      "title": "J1監督を引き抜きのサウジクラブが「深刻な財政危機」 給与未払いが発生…補強に制限と現地報道(FOOTBALL ZONE)",
-      "summary": "サウジアラビア1部アル・イテファクは、給与未払いや負債の影響により深刻な財政問題に直面しており、今冬の移籍市場での補強に制限がかかる可能性が浮上している。サウジアラビア紙「アル・リヤディヤ」が報じた。",
-      "link": "https://news.yahoo.co.jp/articles/1b13b8663e6ca0c6c87f9b81d469fa5db9d8ca71?source=rss",
-      "pubDate": "2026-11-17T00:20:00.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/1b13b8663e6ca0c6c87f9b81d469fa5db9d8ca71?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "日本代表、パラグアイ戦予想スタメン紹介【左WG】J1でもキレキレ？ 抜群クロスを持つ小さなアタッカー(フットボールチャンネル)",
-      "summary": "サッカー日本代表は11月17日、シンガポールでパラグアイ代表との国際親善試合に臨む。14日のブラジル戦では3-2の勝利を収めたが、今回は中2日での一戦となる。森保一監督は先発メンバーを大幅に入れ替え、",
-      "link": "https://news.yahoo.co.jp/articles/d981a466d7693960c46e0ef6928aba618c5a9947?source=rss",
-      "pubDate": "2026-11-17T00:01:11.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [
-        "national-team"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/d981a466d7693960c46e0ef6928aba618c5a9947?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "二宮和也が開催「ニノさん忘年会」に豪華芸能人が続々と参加…Ｘ「どういう経緯？」「仲良しだ」(日刊スポーツ)",
-      "summary": "俳優二宮和也（43）が16日夜、Xを更新。芸能界豪華忘年会を報告した。 「ニノさん忘年会ですわよ」とつづり、複数枚の写真を公開。「二宮会」には、朝日奈央、陣内智則、平成ノブシコブシ吉村崇、ガンバレルー",
-      "link": "https://news.yahoo.co.jp/articles/1421108d0bc659bfff8907e4efd6905f3a0c6430?source=rss",
-      "pubDate": "2026-11-16T23:51:07.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "gamba"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/1421108d0bc659bfff8907e4efd6905f3a0c6430?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "J1で日本人最多G→連続の代表選外「整理できていない」 線引きされた現実…欧州挑戦へ「自分も一度は」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/685476",
-      "pubDate": "2026-11-16T20:20:00.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/685476"
         }
       ]
     }
