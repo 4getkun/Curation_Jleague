@@ -1,7 +1,136 @@
 {
-  "generatedAt": "2026-12-17T00:58:41.526Z",
-  "count": 545,
+  "generatedAt": "2026-12-17T06:53:18.555Z",
+  "count": 551,
   "items": [
+    {
+      "title": "【浦和】曺貴裁監督「期待に応えること。責任を持ってやっていく」堀之内SDの監督交代否定受け(日刊スポーツ)",
+      "summary": "浦和レッズの曺貴裁監督（57）が17日、オンライン会見に臨んだ。 第19節を終え、7勝3分け9敗の10位で前半戦を折り返した。現在7戦未勝利。「今の順位で納得できると言う人は浦和には誰もいないし、僕も",
+      "link": "https://news.yahoo.co.jp/articles/cc109e7266dd0312944d4bfdf696c9857fd9e407?source=rss",
+      "pubDate": "2026-12-17T05:11:12.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "reds"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/cc109e7266dd0312944d4bfdf696c9857fd9e407?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "浦和の曺貴裁監督「非常に申し訳ない」 ワースト失点、10位で折り返しに「納得できる人は誰もいない」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/691014",
+      "pubDate": "2026-12-17T04:42:46.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [
+        "reds"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/691014"
+        }
+      ]
+    },
+    {
+      "title": "降格圏→4戦3勝に「残留争いしてるチームの強さじゃない」 J1順位が大混戦「得失点差がキツすぎる」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/691004",
+      "pubDate": "2026-12-17T04:40:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/691004"
+        }
+      ]
+    },
+    {
+      "title": "G大阪を救ったスーパープレー「あれはもう本能」 “不敗神話”継続も「全然何も満足してない」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/690991",
+      "pubDate": "2026-12-17T03:20:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [
+        "gamba"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/690991"
+        }
+      ]
+    },
+    {
+      "title": "「点を決める以外は本当に酷いプレーばっかり」川崎フロンターレ、山市秀翔は素直に喜べなかった。J1初ゴールの裏にあった覚悟【コラム】",
+      "summary": "川崎フロンターレの山市秀翔が浦和レッズ戦で待望のJ1初ゴールを決めた。しかし、試合後のルーキーは素直に喜ぶことができず、自らのパフォーマンスに厳しい評価を下していた。公式戦3連敗という苦しい状況の中、結果を渇望していた山市は、どのような覚悟…",
+      "link": "https://www.footballchannel.jp/2026/12/17/post1062899/",
+      "pubDate": "2026-12-17T02:50:45.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "frontale"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/17/post1062899/"
+        }
+      ]
+    },
+    {
+      "title": "Jリーグ28歳が驚異の「98.4％」 フル出場で実証した「124/126」…上回るのは元日本代表10番ら「2人のみ」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/690983",
+      "pubDate": "2026-12-17T02:30:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [
+        "national-team"
+      ],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/690983"
+        }
+      ]
+    },
+    {
+      "title": "J2最新順位、11位から15位まで勝ち点6差 中位4クラブが揃って引き分け、昇格PO圏と降格圏までの距離は？",
+      "summary": "明治安田J2リーグは13日に第22節の全10試合を終え、冬季中断期間に入った。J1昇格プレーオフ圏や残留圏を巡る争いが激化する中、11位から14位につける4クラブは年内最終節で揃って引き分けに終わった。11位から15位までの5クラブは勝ち点…",
+      "link": "https://www.footballchannel.jp/2026/12/17/post1062890/",
+      "pubDate": "2026-12-17T02:05:59.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/17/post1062890/"
+        }
+      ]
+    },
     {
       "title": "苦闘の末に6戦ぶり勝利を掴んだ鹿島、勢いそのままに35周年記念試合、天皇杯へ!(チケットぴあ)",
       "summary": "この白星は大きい。12月16日・メルカリスタジアムでの『2026/27明治安田J1リーグ』第16節で5戦勝ちなしだった鹿島アントラーズが10戦負けなしのFC町田ゼルビアに勝利。1か月半ぶりとなる勝点3",
@@ -1016,22 +1145,21 @@
       ]
     },
     {
-      "title": "岡山vs柏 試合記録",
-      "summary": "【J1第19節】(JFEス)岡山 0-0(前半0-0)柏[柏]山田雄士(70分)、小泉佳穂(71分)観衆:13,973人主審:上田益也├中3日で天皇杯の再戦…互いに決定機少なく岡山と柏はスコアレス決着├引き分け数リーグ最少の2位・柏、昨季か…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465114-465114-fl",
-      "pubDate": "2026-12-14T09:50:28.000Z",
+      "title": "八戸、明治大MF宇水聖凌の27年加入内定を発表「感謝の気持ちを常に忘れず、プロサッカー選手としての人生をスタートします」",
+      "summary": "ヴァンラーレ八戸は14日、明治大MF宇水聖凌の27年加入内定を発表した。 宇水はクラブを通じ、以下のようにコメントしている。「2027年よりヴァンラーレ八戸に加入することになりました、明治大学の宇水聖凌です。幼い頃からの夢であったプロサッカ…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465237-465237-fl",
+      "pubDate": "2026-12-14T10:34:23.000Z",
       "source": "ゲキサカ（国内サッカー）",
       "sourceId": "gekisaka-domestic",
-      "teams": [
-        "fagiano",
-        "reysol"
+      "teams": [],
+      "topics": [
+        "signing"
       ],
-      "topics": [],
       "sources": [
         {
           "name": "ゲキサカ（国内サッカー）",
           "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465114-465114-fl"
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465237-465237-fl"
         }
       ]
     },
@@ -10410,23 +10538,6 @@
           "name": "日刊スポーツ（Yahoo!ニュース経由）",
           "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/84c5c83ffd923d1f47e07bd8a3d156056f09692d?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "20歳逸材がJ1名門内定「まじで言ってる？」 1年生で全国MVP…世代屈指のMF「三笘級だよね」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/685645",
-      "pubDate": "2026-11-17T04:10:00.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/685645"
         }
       ]
     }
