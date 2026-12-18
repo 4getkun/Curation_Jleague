@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T14:14:57.883Z",
+  "generatedAt": "2026-12-18T19:07:03.956Z",
   "count": 567,
   "items": [
     {
@@ -1542,13 +1542,15 @@
       ]
     },
     {
-      "title": "群馬22歳FW小野関虎之介、FC BASARA HYOGOへのレンタル期間が満了に",
-      "summary": "ザスパ群馬は15日、FW小野関虎之介(22)について、FC BASARA HYOGO(関西サッカーリーグ1部)への育成型期限付き移籍期間が満了となったことを発表した。 群馬県出身の小野関は高崎健康福祉大高崎高から2023年に群馬へ加入。昨年…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465266-465266-fl",
-      "pubDate": "2026-12-15T05:05:00.000Z",
+      "title": "C大阪がパブロ・マチン監督の契約解除を発表…次戦は大島康明コーチが暫定指揮へ",
+      "summary": "セレッソ大阪は15日、パブロ・マチン監督(51)について話し合いの結果、双方合意のもと契約を解除し、退任することになったと発表した。 19日に行われるJ1第20節・ジェフユナイテッド千葉戦に関しては、大島康明コーチ(45)が暫定的に指揮を執…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465267-465267-fl",
+      "pubDate": "2026-12-15T05:38:01.000Z",
       "source": "ゲキサカ（国内サッカー）",
       "sourceId": "gekisaka-domestic",
-      "teams": [],
+      "teams": [
+        "cerezo"
+      ],
       "topics": [
         "trade"
       ],
@@ -1556,7 +1558,7 @@
         {
           "name": "ゲキサカ（国内サッカー）",
           "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465266-465266-fl"
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465267-465267-fl"
         }
       ]
     },
