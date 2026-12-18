@@ -1,7 +1,48 @@
 {
-  "generatedAt": "2026-12-17T22:36:49.433Z",
-  "count": 557,
+  "generatedAt": "2026-12-18T01:51:22.131Z",
+  "count": 559,
   "items": [
+    {
+      "title": "30歳ブラジル人FWが「Jリーグ行きの可能性」 東京Vと交渉報道…米MLSと争奪戦も「新たな選択肢」(FOOTBALL ZONE)",
+      "summary": "ブラジル1部ECヴィトーリアに所属するFWヘナト・カイザーに、日本の東京ヴェルディが獲得に向けた交渉を行っていることが明らかになった。ブラジルメディア「アレーナ・フブロ＝ネグラ」が現地時間10月17日",
+      "link": "https://news.yahoo.co.jp/articles/56d554136fcdab298b436043aab031b4f4223503?source=rss",
+      "pubDate": "2026-12-18T01:40:00.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "verdy"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/56d554136fcdab298b436043aab031b4f4223503?source=rss"
+        },
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/691093"
+        }
+      ]
+    },
+    {
+      "title": "【相模原】Ｊリーグにモノ申した監督は今、富良野に？「もっと成長します」と飛躍誓う(日刊スポーツ)",
+      "summary": "J3首位のSC相模原を指揮するドイツ生まれのシュタルフ悠紀リヒャルト監督（42）が、18日までに自身のインスタグラムのストーリーズを更新。【写真】シュタルフ悠紀リヒャルト氏のインスタグラムから さだま",
+      "link": "https://news.yahoo.co.jp/articles/323626772a3e0a34095613007b701c8fe58f434e?source=rss",
+      "pubDate": "2026-12-17T23:23:32.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/323626772a3e0a34095613007b701c8fe58f434e?source=rss"
+        }
+      ]
+    },
     {
       "title": "J1クラブが大注目！？ J2で輝きを放つ選手5人",
       "summary": "2026/27シーズンの明治安田J2リーグでは、上のカテゴリーでの活躍にも期待を抱かせる選手たちが存在感を放っている。J1でも即戦力となり得る実力者から、今後の成長が楽しみな若き逸材まで、冬の移籍市場で注目を集めても不思議ではないタレントは…",
@@ -1393,19 +1434,23 @@
       ]
     },
     {
-      "title": "岐阜、吉田恵コーチが辞任「自らの責任を重く受け止めております」",
-      "summary": "FC岐阜は14日、吉田恵コーチの辞任を発表した。 今年からコーチに就任した吉田氏はクラブを通じ、「このたび、一身上の都合により、シーズン途中でありながらチームを離れることとなりました。クラブとして重要な時期にこのような決断に至り、ファン・サ…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465251-465251-fl",
-      "pubDate": "2026-12-14T13:39:51.000Z",
+      "title": "名古屋vs水戸 試合記録",
+      "summary": "【J1第19節】(豊田ス)名古屋 1-1(前半1-0)水戸[名]オウンゴール(45分+1)[水]オウンゴール(62分)[名]森島司(76分)[水]山本隼大(40分)、鳥海芳樹(45分)、パトリッキ(71分)観衆:35,119人主審:清水勇人…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465126-465126-fl",
+      "pubDate": "2026-12-14T17:30:01.000Z",
       "source": "ゲキサカ（国内サッカー）",
       "sourceId": "gekisaka-domestic",
-      "teams": [],
+      "teams": [
+        "grampus",
+        "hollyhock",
+        "s-pulse"
+      ],
       "topics": [],
       "sources": [
         {
           "name": "ゲキサカ（国内サッカー）",
           "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465251-465251-fl"
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465126-465126-fl"
         }
       ]
     },
