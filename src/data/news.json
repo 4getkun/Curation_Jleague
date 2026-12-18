@@ -1,7 +1,123 @@
 {
-  "generatedAt": "2026-12-18T19:07:03.956Z",
-  "count": 567,
+  "generatedAt": "2026-12-18T22:56:17.101Z",
+  "count": 569,
   "items": [
+    {
+      "title": "J1年内最終節へ、2〜4位が勝ち点3差 4〜7位はわずか4ポイント差と熾烈な争い 神戸とマリノスが直接対決、川崎Fは柏レイソルと激突",
+      "summary": "明治安田J1リーグは19日、年内最終節となる第20節の全10試合が行われる。首位FC東京が2位柏レイソルに勝ち点6差をつけている一方、2〜4位の3クラブは勝ち点3差、4〜7位の4クラブはわずか4ポイント差となっている。上位争いが激しさを増す…",
+      "link": "https://www.footballchannel.jp/2026/12/19/post1063141/",
+      "pubDate": "2026-12-18T21:25:37.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/19/post1063141/"
+        }
+      ]
+    },
+    {
+      "title": "最も稼いでいるのは？ Jリーグ胸スポンサー企業の売上高ランキング11〜20位",
+      "summary": "Jリーグ各クラブのユニフォームの胸には、チームを支える企業や商品の名が刻まれている。その中には、前身のサッカー部を生んだ企業や、地域との縁から支援を続ける企業もある。では、胸スポンサーを務める企業の売上高が最も大きいのはどこなのか。今回は2…",
+      "link": "https://www.footballchannel.jp/2026/12/19/post1062929/",
+      "pubDate": "2026-12-18T21:00:37.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/19/post1062929/"
+        }
+      ]
+    },
+    {
+      "title": "Jリーグで続くスペイン人指揮官の解任 成功例はわずかも…難解な秩序と自由のバランス",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/691213",
+      "pubDate": "2026-12-18T20:40:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [
+        "personnel"
+      ],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/691213"
+        }
+      ]
+    },
+    {
+      "title": "【川崎F】現役引退の小林悠、パンがつないだ不思議な縁 等々力で同姓同名店主の酵母パン販売(日刊スポーツ)",
+      "summary": "川崎フロンターレ一筋17年のFW小林悠（39）が慣れ親しんだホーム等々力で現役生活に別れを告げる。今日19日に行われる柏戦でのプレーを最後に現役引退。偉大なストライカーを送り出すためにJリーグNO・1",
+      "link": "https://news.yahoo.co.jp/articles/4de7f460525b2c29fb4f5ed4508fbf0dfb136579?source=rss",
+      "pubDate": "2026-12-18T20:10:01.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "frontale"
+      ],
+      "topics": [
+        "retirement"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/4de7f460525b2c29fb4f5ed4508fbf0dfb136579?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【手記】ふろん太「ユウのゴールは特別 何度も勇気もらった」引退の仲良し川崎Ｆ小林悠ねぎらう(日刊スポーツ)",
+      "summary": "川崎フロンターレ一筋17年のFW小林悠（39）が、ついにラストマッチを迎える。J1歴代7位の144ゴールを決めてきたストライカーは、19日の柏戦（U等々力）を最後にユニホームを脱ぐ。入団時から仲良しだ",
+      "link": "https://news.yahoo.co.jp/articles/f6ca14963130146895dc4ab62521affd49c632f9?source=rss",
+      "pubDate": "2026-12-18T20:10:00.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "frontale"
+      ],
+      "topics": [
+        "retirement"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/f6ca14963130146895dc4ab62521affd49c632f9?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【川崎Ｆ】小林悠、19日ホーム等々力での柏戦で現役生活に別れ「本当ボロボロなんで限界っす」(日刊スポーツ)",
+      "summary": "川崎フロンターレ一筋17年のFW小林悠（39）が慣れ親しんだホーム等々力で現役生活に別れを告げる。【写真】9日、横浜戦でゴールを狙う川崎F小林悠 今日19日に行われる柏戦でのプレーを最後に現役引退。中",
+      "link": "https://news.yahoo.co.jp/articles/0d3fb1138d1e3b89f3703140b7a692217d866158?source=rss",
+      "pubDate": "2026-12-18T20:00:01.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "frontale"
+      ],
+      "topics": [
+        "retirement"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/0d3fb1138d1e3b89f3703140b7a692217d866158?source=rss"
+        }
+      ]
+    },
     {
       "title": "「うぉぉぉ！」「胸熱っ！」岡崎慎司の記念試合に漫画『シュート！』作者が直筆アート！ 主人公のユニ姿でダイビングヘッド(スポーティングニュース日本版)",
       "summary": "2027年1月16日（土）、サッカーJ1の清水エスパルス（清水）のホーム、IAIスタジアム日本平で、元日本代表FW岡崎慎司の記念試合『OKAZAKI × SHIMIZU REUNION MATCH』が",
@@ -10768,82 +10884,6 @@
           "name": "Yahoo!ニュース スポーツ",
           "sourceId": "yahoo-sports",
           "link": "https://news.yahoo.co.jp/articles/4a620108c5e023aa056cd61719933b17a1dadd6c?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "J1、市場価値との順位差ワースト5位。順位が近いライバルにも敗戦…。勝ち切れない理由は？(フットボールチャンネル)",
-      "summary": "選手の推定市場価値が高くても、必ずしもリーグ戦で好成績を残せるわけではない。2026/27シーズンの明治安田J1リーグは第14節を終え、戦力評価と実際の順位に大きな差が生じているクラブもある。データサ",
-      "link": "https://news.yahoo.co.jp/articles/a1207b6aed1ec924d55c106ea17033b2850ae7d1?source=rss",
-      "pubDate": "2026-11-18T22:50:36.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/a1207b6aed1ec924d55c106ea17033b2850ae7d1?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "鹿島を飛び出し半年間「出鼻くじかれた」 海外移籍で衝撃…メッシと対峙で味わった「無力感」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/686037",
-      "pubDate": "2026-11-18T22:01:00.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [
-        "antlers"
-      ],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/686037"
-        }
-      ]
-    },
-    {
-      "title": "市場価値は高いのに…。J1、順位とのギャップが大きいクラブランキングワースト1位～5位",
-      "summary": "選手の推定市場価値が高くても、必ずしもリーグ戦で好成績を残せるわけではない。2026/27シーズンの明治安田J1リーグは第14節を終え、戦力評価と実際の順位に大きな差が生じているクラブもある。データサイト『Transfermarkt』のクラ…",
-      "link": "https://www.footballchannel.jp/2026/11/19/post1058007/",
-      "pubDate": "2026-11-18T21:00:33.000Z",
-      "source": "フットボールチャンネル",
-      "sourceId": "footballchannel",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "フットボールチャンネル",
-          "sourceId": "footballchannel",
-          "link": "https://www.footballchannel.jp/2026/11/19/post1058007/"
-        }
-      ]
-    },
-    {
-      "title": "ヴィッセル神戸でもプレーしたフアン・マタが現役引退を発表「時には愛するものを手放すことも…ありがとう、フットボール」",
-      "summary": "元スペイン代表MFフアン・マタが現役引退を発表した。",
-      "link": "https://www.footballchannel.jp/2026/11/19/post1058294/",
-      "pubDate": "2026-11-18T20:00:59.000Z",
-      "source": "フットボールチャンネル",
-      "sourceId": "footballchannel",
-      "teams": [
-        "vissel"
-      ],
-      "topics": [
-        "retirement"
-      ],
-      "sources": [
-        {
-          "name": "フットボールチャンネル",
-          "sourceId": "footballchannel",
-          "link": "https://www.footballchannel.jp/2026/11/19/post1058294/"
         }
       ]
     }
