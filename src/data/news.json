@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-19T13:26:12.102Z",
-  "count": 608,
+  "generatedAt": "2026-12-19T17:45:06.824Z",
+  "count": 606,
   "items": [
     {
-      "title": "【川崎Ｆ】小林悠「かっこいい姿を子供たちと妻に見せたい一心」家族の力に後押しされ17年プレー(日刊スポーツ)",
-      "summary": "＜明治安田J1：川崎F4－0柏＞◇19日◇第20節◇U等々力 川崎フロンターレ一筋17年のFW小林悠（39）が現役ラストマッチを終えた。チームは今季公式戦で3連敗していた2位柏レイソルに4－0で快勝。",
-      "link": "https://news.yahoo.co.jp/articles/b53ca6b8377d6db934ebd702bf7ff54cb5ad3708?source=rss",
-      "pubDate": "2026-12-19T13:19:48.000Z",
+      "title": "「最高のサッカー人生」を胸に…背番号11・小林悠が17年のキャリアに幕、仲間と等々力が贈った最高の別れ(サッカーキング)",
+      "summary": "「めちゃくちゃ幸せでした。最高でした。嫌なこと、辛いこともありましたけど、それもひっくるめて最高のサッカー人生だったなと胸を張って言えます」 12月19日、川崎フロンターレに忠誠を誓い、17シーズンを",
+      "link": "https://news.yahoo.co.jp/articles/de9541b469ea15f71339361c0386316750df6099?source=rss",
+      "pubDate": "2026-12-19T15:15:41.000Z",
       "source": "Yahoo!ニュース スポーツ",
       "sourceId": "yahoo-sports",
       "teams": [
@@ -17,6 +17,65 @@
         {
           "name": "Yahoo!ニュース スポーツ",
           "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/de9541b469ea15f71339361c0386316750df6099?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "Ｊ１川崎 中村憲剛ＨＣが小林悠ねぎらう「随分立派な青年に」「フロンターレ史に残るＦＷ」(東スポWEB)",
+      "summary": "J1川崎の中村憲剛ヘッドコーチ（HC＝46）が現役ラストマッチを終えたFW小林悠（39）の功績をたたえた。 小林は明治安田J1リーグ第20節柏戦（19日、U等々力）で後半20分から出場。チームは小林に",
+      "link": "https://news.yahoo.co.jp/articles/3529f4fe168e74cc3a4d8eed7412c71e20cc2cd2?source=rss",
+      "pubDate": "2026-12-19T15:10:23.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "frontale"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/3529f4fe168e74cc3a4d8eed7412c71e20cc2cd2?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【川崎F】中村憲剛から小林悠へ、そして脇坂泰斗へ「弟」へとつなぐ思い。「そうやって強くなってきた。今日をターニングポイントにしなきゃいけない」(サッカーマガジンWeb)",
+      "summary": "12月19日の明治安田J1リーグ第20節で、川崎フロンターレが柏レイソルに4-0で完勝。この試合で引退が決まっていた小林悠を気持ち良く送り出した。脇坂泰斗は貴重な追加点を決めるなど、「弟」として、キャ",
+      "link": "https://news.yahoo.co.jp/articles/94cf677b277a92590be74a9ffd1f24ae0ea016e2?source=rss",
+      "pubDate": "2026-12-19T14:46:59.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "frontale"
+      ],
+      "topics": [
+        "retirement"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/94cf677b277a92590be74a9ffd1f24ae0ea016e2?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【川崎Ｆ】小林悠「かっこいい姿を子供たちと妻に見せたい一心」家族の力に後押しされ17年プレー(日刊スポーツ)",
+      "summary": "＜明治安田J1：川崎F4－0柏＞◇19日◇第20節◇U等々力 川崎フロンターレ一筋17年のFW小林悠（39）が現役ラストマッチを終えた。チームは今季公式戦で3連敗していた2位柏レイソルに4－0で快勝。",
+      "link": "https://news.yahoo.co.jp/articles/b53ca6b8377d6db934ebd702bf7ff54cb5ad3708?source=rss",
+      "pubDate": "2026-12-19T13:19:48.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "frontale"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/b53ca6b8377d6db934ebd702bf7ff54cb5ad3708?source=rss"
         }
       ]
@@ -169,8 +228,8 @@
       "summary": "＜明治安田J1：川崎F4－0柏＞◇19日◇第20節◇U等々力 川崎フロンターレ一筋17年のFW小林悠（39）が現役ラストマッチを終えた。チームは今季公式戦で3連敗していた2位柏レイソルに4－0で快勝。",
       "link": "https://news.yahoo.co.jp/articles/c22aa1649c9a06d5044eb9dce79a5481eb5f27de?source=rss",
       "pubDate": "2026-12-19T12:41:44.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
       "teams": [
         "frontale"
       ],
@@ -179,8 +238,8 @@
       ],
       "sources": [
         {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/c22aa1649c9a06d5044eb9dce79a5481eb5f27de?source=rss"
         }
       ]
@@ -190,16 +249,16 @@
       "summary": "＜明治安田J1：川崎F4－0柏＞◇19日◇第20節◇U等々力 川崎フロンターレはFW小林悠（39）の現役ラストマッチを白星で締めた。2位で今季公式戦で3連敗していた柏レイソルに4－0で雪辱した。【写真",
       "link": "https://news.yahoo.co.jp/articles/9473f75901a1e006259439d73f95ca742fd70f51?source=rss",
       "pubDate": "2026-12-19T12:41:10.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
       "teams": [
         "frontale"
       ],
       "topics": [],
       "sources": [
         {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/9473f75901a1e006259439d73f95ca742fd70f51?source=rss"
         }
       ]
@@ -209,8 +268,8 @@
       "summary": "川崎フロンターレは19日、現役ラストマッチを終えたFW小林悠（39）の引退試合を来年6月12日にU等々力で開催すると発表した。【写真】子どもの頭をなでる小林悠と、笑顔で見守る夫人 J1歴代7位の144",
       "link": "https://news.yahoo.co.jp/articles/183ee0aef4f2bcb348e0d2102ce11cc1363b7e25?source=rss",
       "pubDate": "2026-12-19T12:39:59.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
       "teams": [
         "frontale"
       ],
@@ -219,8 +278,8 @@
       ],
       "sources": [
         {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/183ee0aef4f2bcb348e0d2102ce11cc1363b7e25?source=rss"
         }
       ]
@@ -1631,6 +1690,27 @@
       ]
     },
     {
+      "title": "C大阪加入内定の国士舘大DF林禮蒼が特別指定選手認定",
+      "summary": "セレッソ大阪は17日、国士舘大のDF林禮蒼(22)が同日付けで日本サッカー協会(JFA)からJFA・Jリーグ特別指定選手として認定されたと発表した。 滋賀県出身の林は、京都サンガF.C.U-15から京都橘高を経て国士舘大へ。2027年1月か…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465359-465359-fl",
+      "pubDate": "2026-12-17T05:55:00.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [
+        "cerezo"
+      ],
+      "topics": [
+        "signing"
+      ],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465359-465359-fl"
+        }
+      ]
+    },
+    {
       "title": "【浦和】曺貴裁監督「期待に応えること。責任を持ってやっていく」堀之内SDの監督交代否定受け(日刊スポーツ)",
       "summary": "浦和レッズの曺貴裁監督（57）が17日、オンライン会見に臨んだ。 第19節を終え、7勝3分け9敗の10位で前半戦を折り返した。現在7戦未勝利。「今の順位で納得できると言う人は浦和には誰もいないし、僕も",
       "link": "https://news.yahoo.co.jp/articles/cc109e7266dd0312944d4bfdf696c9857fd9e407?source=rss",
@@ -1775,25 +1855,6 @@
           "name": "Yahoo!ニュース スポーツ",
           "sourceId": "yahoo-sports",
           "link": "https://news.yahoo.co.jp/articles/8f94e631a7602ac05b3f72bc6b8abd541d621744?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "鳥取23歳FW篠田大輝が右膝前十字靭帯損傷および右膝外側半月板損傷",
-      "summary": "[故障者情報] ガイナーレ鳥取は16日、FW篠田大輝が右膝前十字靭帯損傷および右膝外側半月板損傷と診断されたことを発表した。 23歳の篠田は昌平高から日本体育大を経て、2026シーズンから鳥取に加入。今季J3リーグでは、ここまで20試合3ゴ…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465350-465350-fl",
-      "pubDate": "2026-12-17T00:36:00.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [],
-      "topics": [
-        "injury"
-      ],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465350-465350-fl"
         }
       ]
     },
@@ -11547,103 +11608,6 @@
           "name": "日刊スポーツ（Yahoo!ニュース経由）",
           "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/445113f7d37cdf0f3170eb37e5fe66a351e11161?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "鈴木誠也 パドレス移籍浮上 球団が施設に招いたと米記者報じる ダルビッシュ、松井と共闘も(日刊スポーツ)",
-      "summary": "カブスからFAとなった鈴木誠也外野手（32）の移籍先候補に、パドレスが浮上した。鈴木がパ軍の本拠地サンディエゴを訪問したと、米専門局ESPNのジェフ・パッサン記者が18日（日本時間19日）、報じた。今",
-      "link": "https://news.yahoo.co.jp/articles/1a2576cbced53b7b8f0444a09ef77c6c7c7ab0a1?source=rss",
-      "pubDate": "2026-11-19T17:00:01.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "jef-chiba"
-      ],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/1a2576cbced53b7b8f0444a09ef77c6c7c7ab0a1?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "FC町田ゼルビアの黒田剛監督がAFC年間最優秀監督賞！佐藤龍之介も年間最優秀ユースプレーヤーに選出",
-      "summary": "アジアサッカー連盟（AFC）は19日、タイのバンコクで「AFCアワード2026」を開催し、FC町田ゼルビアの黒田剛監督が年間最優秀監督賞（男子）、バレンシアに所属するMF佐藤龍之介が年間最優秀ユースプレーヤー賞（男子）を受賞した。日本サッカ…",
-      "link": "https://www.footballchannel.jp/2026/11/19/post1058417/",
-      "pubDate": "2026-11-19T14:13:28.000Z",
-      "source": "フットボールチャンネル",
-      "sourceId": "footballchannel",
-      "teams": [
-        "zelvia"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "フットボールチャンネル",
-          "sourceId": "footballchannel",
-          "link": "https://www.footballchannel.jp/2026/11/19/post1058417/"
-        }
-      ]
-    },
-    {
-      "title": "【横浜】山根陸、左膝内側側副靱帯損傷「今後の経過を見ながら慎重に判断してまいります」(日刊スポーツ)",
-      "summary": "横浜F・マリノスは19日、MF山根陸（23）が神奈川県内の病院で検査を受け、左ひざ内側側副靱帯（じんたい）損傷と診断されたことを発表した。 15日のルヴァンカップ準々決勝第2戦・鹿島アントラーズ戦で負",
-      "link": "https://news.yahoo.co.jp/articles/11b79800b4c61989a1222af65474bd1a3f67fc95?source=rss",
-      "pubDate": "2026-11-19T13:53:38.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "marinos"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/11b79800b4c61989a1222af65474bd1a3f67fc95?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【町田】黒田剛監督、アジア年間最優秀監督！授賞式は欠席、宮本会長がトロフィー受け取る(日刊スポーツ)",
-      "summary": "FC町田ゼルビアは19日、黒田剛監督（56）がアジアサッカー連盟（AFC）年間最優秀監督賞（男子）を受賞したと発表した。【写真】日本サッカー協会の宮本恒靖会長 タイ・バンコクで同日に行われた表彰式で受",
-      "link": "https://news.yahoo.co.jp/articles/4bc2fdda02929390d215bddf512b3a9d3ca58d41?source=rss",
-      "pubDate": "2026-11-19T13:44:52.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "zelvia"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/4bc2fdda02929390d215bddf512b3a9d3ca58d41?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "町田・黒田剛監督がAFC年間最優秀コーチ賞! 青森山田高からプロ転身4年目で快挙(ゲキサカ)",
-      "summary": "FC町田ゼルビアは19日、黒田剛監督(56)がアジアサッカー連盟(AFC)の年間最優秀コーチ賞(男子)を受賞したことを発表した。 同日、タイ・バンコクで開催された「AFCアワード・バンコク2026」で",
-      "link": "https://news.yahoo.co.jp/articles/c54a9fb92bfc7a90cc5b96fe59aa63e68cf2a5a0?source=rss",
-      "pubDate": "2026-11-19T13:32:01.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "zelvia"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/c54a9fb92bfc7a90cc5b96fe59aa63e68cf2a5a0?source=rss"
         }
       ]
     }
