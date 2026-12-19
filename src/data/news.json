@@ -1,7 +1,60 @@
 {
-  "generatedAt": "2026-12-18T22:56:17.101Z",
-  "count": 569,
+  "generatedAt": "2026-12-19T01:48:51.363Z",
+  "count": 571,
   "items": [
+    {
+      "title": "【今日のJリーグ】12月19日の明治安田Jリーグ キックオフ時間・放送予定・対戦カードは？",
+      "summary": "明治安田J1リーグは19日、第20節の10試合が開催される。キックオフ時間や放送予定、対戦カードなどは以下の通り。",
+      "link": "https://www.footballchannel.jp/2026/12/19/post1063041/",
+      "pubDate": "2026-12-19T01:30:48.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/19/post1063041/"
+        }
+      ]
+    },
+    {
+      "title": "【今日のJリーグ】12月19日の明治安田Jリーグ キックオフ時間・放送予定・対戦カードは？(フットボールチャンネル)",
+      "summary": "明治安田J1リーグは19日、第20節の10試合が開催される。キックオフ時間や放送予定、対戦カードなどは以下の通り。Jリーグ｜順位表・試合日程など【2026/27】●J113:00 ジェフユナイテッド千",
+      "link": "https://news.yahoo.co.jp/articles/2a9801358668e04a6f15c25c3edf7d6841192109?source=rss",
+      "pubDate": "2026-12-19T01:30:09.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "jef-chiba"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/2a9801358668e04a6f15c25c3edf7d6841192109?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "W杯経験の17歳逸材は「欠かせない存在」 J1でも圧巻の活躍…名将も絶賛した“二刀流”「見ての通りです」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/691260",
+      "pubDate": "2026-12-18T23:58:50.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/691260"
+        }
+      ]
+    },
     {
       "title": "J1年内最終節へ、2〜4位が勝ち点3差 4〜7位はわずか4ポイント差と熾烈な争い 神戸とマリノスが直接対決、川崎Fは柏レイソルと激突",
       "summary": "明治安田J1リーグは19日、年内最終節となる第20節の全10試合が行われる。首位FC東京が2位柏レイソルに勝ち点6差をつけている一方、2〜4位の3クラブは勝ち点3差、4〜7位の4クラブはわずか4ポイント差となっている。上位争いが激しさを増す…",
@@ -1658,23 +1711,21 @@
       ]
     },
     {
-      "title": "C大阪がパブロ・マチン監督の契約解除を発表…次戦は大島康明コーチが暫定指揮へ",
-      "summary": "セレッソ大阪は15日、パブロ・マチン監督(51)について話し合いの結果、双方合意のもと契約を解除し、退任することになったと発表した。 19日に行われるJ1第20節・ジェフユナイテッド千葉戦に関しては、大島康明コーチ(45)が暫定的に指揮を執…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465267-465267-fl",
-      "pubDate": "2026-12-15T05:38:01.000Z",
+      "title": "鹿児島が有田稜と江川慶城の負傷を報告…いずれも全治未定",
+      "summary": "[故障者情報] 鹿児島ユナイテッドFCは15日、FW有田稜とDF江川慶城の怪我について報告した。 有田は11月8日のJ3第16節・SC相模原戦で負傷。頸椎椎間板ヘルニアと診断され、5日に手術を受けた。全治については未定となっている。 江川は…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465270-465270-fl",
+      "pubDate": "2026-12-15T05:58:00.000Z",
       "source": "ゲキサカ（国内サッカー）",
       "sourceId": "gekisaka-domestic",
-      "teams": [
-        "cerezo"
-      ],
+      "teams": [],
       "topics": [
-        "trade"
+        "injury"
       ],
       "sources": [
         {
           "name": "ゲキサカ（国内サッカー）",
           "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465267-465267-fl"
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465270-465270-fl"
         }
       ]
     },
@@ -10865,25 +10916,6 @@
           "name": "日刊スポーツ（Yahoo!ニュース経由）",
           "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/591039b7cc475ee4683ecf870c0029be7179884e?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【川崎Ｆ】国士舘大25年ぶりＶ導いた本間凜「悠さんからポジション取らないと」小林悠超え照準(日刊スポーツ)",
-      "summary": "川崎フロンターレに来年1月から加入の内定がしている国士舘大FW本間凜（22）が18日、川崎市内で行われた全体練習に合流した。【写真】本間凜がポジションを取りたい川崎Ｆの点取り屋 関東大学リーグ1部の最",
-      "link": "https://news.yahoo.co.jp/articles/4a620108c5e023aa056cd61719933b17a1dadd6c?source=rss",
-      "pubDate": "2026-11-18T23:00:01.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "frontale"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/4a620108c5e023aa056cd61719933b17a1dadd6c?source=rss"
         }
       ]
     }
