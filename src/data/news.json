@@ -1,7 +1,65 @@
 {
-  "generatedAt": "2026-12-23T14:08:26.555Z",
-  "count": 671,
+  "generatedAt": "2026-12-23T20:01:50.592Z",
+  "count": 673,
   "items": [
+    {
+      "title": "【天皇杯】J2横浜FC“下克上”クラブ初の4強進出 ダービー制し格上3連破(スポニチアネックス)",
+      "summary": "◇天皇杯準々決勝 横浜FC 2―1 横浜M（2026年12月23日 ニッパツ） サッカーの天皇杯準々決勝4試合が行われ、J2横浜FCが横浜F・マリノスとの“横浜ダービー”を2―1で制し、クラブ初の4強",
+      "link": "https://news.yahoo.co.jp/articles/febbfb8af10e2584174fc7486d175398ffd78151?source=rss",
+      "pubDate": "2026-12-23T19:30:00.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "marinos"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/febbfb8af10e2584174fc7486d175398ffd78151?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【天皇杯】柏FW藤尾 古巣・町田斬り弾!“個人連覇”へ前進「優勝を狙うしかない」(スポニチアネックス)",
+      "summary": "◇サッカー天皇杯準々決勝 柏 4―1 町田（2026年12月23日 Gスタ） 前回大会で得点王とMVPをダブル受賞し、町田の優勝に貢献した柏FW藤尾が“個人連覇”へ前進した。 2―0で迎えた前半25分",
+      "link": "https://news.yahoo.co.jp/articles/71fd74f06c8f88012f7f0c10741344dd2c93d5ec?source=rss",
+      "pubDate": "2026-12-23T19:25:00.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "reysol",
+        "zelvia"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/71fd74f06c8f88012f7f0c10741344dd2c93d5ec?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【天皇杯】横浜コリカ監督「非常に悔しい」横浜FCとのダービーで不覚を取りサポから大ブーイング(日刊スポーツ)",
+      "summary": "＜天皇杯：横浜FC2－1横浜＞◇23日◇準々決勝◇ニッパツ三ツ沢球技場 横浜F・マリノスが「横浜ダービー」で不覚を取った。J2に横浜FCに1－2で敗戦。スティーブ・コリカ監督（53）は「非常に悔しいで",
+      "link": "https://news.yahoo.co.jp/articles/6e94f025fef8b8a0553b791bcd097b9bda8fdaba?source=rss",
+      "pubDate": "2026-12-23T14:18:36.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "marinos"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/6e94f025fef8b8a0553b791bcd097b9bda8fdaba?source=rss"
+        }
+      ]
+    },
     {
       "title": "【天皇杯】G大阪FW植中朝日「死にそうでした」でも「勝ち続けてくれたからこそ」4カ月ぶり実戦に笑み(スポニチアネックス)",
       "summary": "◇天皇杯準々決勝 G大阪1―0広島（2026年12月23日 Eピース） G大阪は準優勝した24年大会以来のベスト4進出を果たした。勝利とともに明るい材料になったのがFW植中朝日とMFウェルトンの復帰。",
@@ -64,16 +122,16 @@
       "summary": "＜天皇杯：町田1－4柏＞◇23日◇準々決勝◇町田Gスタ 柏レイソルが連覇を狙ったFC町田ゼルビアに4－1で快勝し、3大会ぶりの4強進出を果たした。MF小泉佳穂（30）が先制点を含む3点に絡む活躍だった",
       "link": "https://news.yahoo.co.jp/articles/27e0296bee9b13d4ff002f0e02ea540623d84265?source=rss",
       "pubDate": "2026-12-23T13:50:50.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
       "teams": [
         "zelvia"
       ],
       "topics": [],
       "sources": [
         {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/27e0296bee9b13d4ff002f0e02ea540623d84265?source=rss"
         }
       ]
@@ -100,16 +158,16 @@
       "summary": "＜天皇杯：横浜FC2－1横浜＞◇23日◇準々決勝◇ニッパツ三ツ沢球技場 J2横浜FCが下克上でクラブ史上初の4強入りを決めた。「横浜ダービー」で横浜F・マリノスに2－1で逆転勝ちした。須藤大輔監督（4",
       "link": "https://news.yahoo.co.jp/articles/42f629f6d68e49de2afd2d50d25d5f88230d5566?source=rss",
       "pubDate": "2026-12-23T13:39:11.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
       "teams": [
         "marinos"
       ],
       "topics": [],
       "sources": [
         {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/42f629f6d68e49de2afd2d50d25d5f88230d5566?source=rss"
         }
       ]
@@ -1421,6 +1479,23 @@
       ]
     },
     {
+      "title": "福島、キングカズの60歳初戦で「歴史的偉業を祝う特別なユニフォーム」着用!! 国立開催J3で特別企画実施へ",
+      "summary": "福島ユナイテッドFCは20日、2027年2月27日にMUFGスタジアム(国立競技場)で開催するJ3第24節のツエーゲン金沢戦で、FW三浦知良の60歳を祝う「60RESPECT」企画を開催すると発表した。 キングカズの名で知られる三浦は来年2…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465578-465578-fl",
+      "pubDate": "2026-12-21T03:23:49.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465578-465578-fl"
+        }
+      ]
+    },
+    {
       "title": "「自分がね、自分がもっといろいろできたなと思うので…」柏レイソル、小泉佳穂が今季最大の大敗で感じた課題「もう少し全体としてサッカーの理解度を上げないと」【コラム】",
       "summary": "柏レイソルは19日、2026/27明治安田J1リーグ第20節で川崎フロンターレと対戦し、0-4で敗れた。リーグ戦3試合連続で無得点に終わり、今季最大の点差での敗戦を喫した。チームの司令塔である小泉佳穂は自身のプレーを反省するとともに、戦術面…",
       "link": "https://www.footballchannel.jp/2026/12/21/post1063359/",
@@ -1455,23 +1530,6 @@
           "name": "フットボールチャンネル",
           "sourceId": "footballchannel",
           "link": "https://www.footballchannel.jp/2026/12/21/post1063330/"
-        }
-      ]
-    },
-    {
-      "title": "大津高10番が大学3年間リーグ戦出場ゼロ…MF田原瑠衣「技術だけでは上には行けない」守備強化で8クラブから声が掛かるまでに成長、新潟内定",
-      "summary": "高校時代に培った自信を失うことはなかった。ただその力が通用するかどうかを試す機会さえもらえなかった。立正大のMF田原瑠衣(4年=大津高)が関東大学リーグで初出場を飾ったのは、4年目の春だった。 しかし、そこからのわずか1シーズンで8クラブか…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465530-465530-fl",
-      "pubDate": "2026-12-21T02:25:09.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465530-465530-fl"
         }
       ]
     },
@@ -12855,25 +12913,6 @@
           "name": "FOOTBALL ZONE",
           "sourceId": "football-zone",
           "link": "https://www.football-zone.net/archives/686840"
-        }
-      ]
-    },
-    {
-      "title": "【川崎Ｆ】OB戦出場の大久保嘉人氏「復活させてほしい」次男・緑二さんが母校の国見高に転入(日刊スポーツ)",
-      "summary": "＜川崎フロンターレ創設30周年記念「OBドリームマッチ」＞◇23日◇U等々力 川崎フロンターレ創設30周年記念「OBドリームマッチ」に出場した大久保嘉人氏（44）が、次男・緑二さんが転入した母校・国見",
-      "link": "https://news.yahoo.co.jp/articles/c1d3e221c1ffe67c15cdcc4c0f06260c3eda2564?source=rss",
-      "pubDate": "2026-11-23T14:10:14.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "frontale"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/c1d3e221c1ffe67c15cdcc4c0f06260c3eda2564?source=rss"
         }
       ]
     }
