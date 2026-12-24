@@ -1,7 +1,48 @@
 {
-  "generatedAt": "2026-12-24T14:30:21.536Z",
-  "count": 678,
+  "generatedAt": "2026-12-24T20:21:33.794Z",
+  "count": 676,
   "items": [
+    {
+      "title": "広島に坂倉のFA移籍先ロッテから人的補償で獲得可能選手リスト 鈴木球団本部長「じっくり考えたい」(スポニチアネックス)",
+      "summary": "広島・鈴木清明球団本部長がロッテから人的補償に関するプロテクト選手28人を除く獲得可能な選手のリストが24日までに届いたことを明かし「じっくり考えたい」と話した。今季の推定年俸1億4000万円でBラン",
+      "link": "https://news.yahoo.co.jp/articles/1246a130443ed0c26fb58f3c3127b528bd1997c5?source=rss",
+      "pubDate": "2026-12-24T20:05:00.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "sanfrecce"
+      ],
+      "topics": [
+        "trade",
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/1246a130443ed0c26fb58f3c3127b528bd1997c5?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【C大阪】渡辺晋氏が次期監督有力候補に浮上 新体制で残留圏ギリギリ17位からの巻き返し狙う(日刊スポーツ)",
+      "summary": "セレッソ大阪の次期監督に渡辺晋氏（53）が有力候補に挙がっていることが24日、分かった。志垣良コーチ（46）の内部昇格の可能性もあったが、渡辺氏が浮上した。 渡辺氏は1996年に札幌入りし、甲府、仙台",
+      "link": "https://news.yahoo.co.jp/articles/86daf41169df2ff30f641dde4fb7fcb9f549a9f3?source=rss",
+      "pubDate": "2026-12-24T19:00:00.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "cerezo"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/86daf41169df2ff30f641dde4fb7fcb9f549a9f3?source=rss"
+        }
+      ]
+    },
     {
       "title": "日本代表FW福田師王所属のチームに元ヴィッセル神戸の指揮官が就任！ トルステン・フィンク氏がカールスルーエの新監督に(theWORLD（ザ・ワールドWeb）)",
       "summary": "ドイツ2部のカールスルーエSCは23日、トルステン・フィンク氏が新監督に就任したことを発表した。“高校生Jリーガー”から日本を代表するストライカーへ 駆け上がった20歳の若武者はわずか4年でW杯の舞台",
@@ -1843,22 +1884,23 @@
       ]
     },
     {
-      "title": "千葉vsC大阪 試合記録",
-      "summary": "【J1第20節】(フクアリ)千葉 1-0(前半0-0)C大阪[千]ンドカ・ボニフェイス(52分)[千]日高大(17分)、エドゥアルド(71分)[C]田中駿汰(15分)、中村拓海(73分)、ディオン・クールズ(90分)観衆:15,606人主審…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465454-465454-fl",
+      "title": "C大阪18歳FW塩尻哲平はトップ&U-18の行き来で濃密な年末連戦…プロの自覚持ち新年へ「スタメンで出る気持ちで」",
+      "summary": "[12.19 J1第20節 千葉 1-0 C大阪 フクアリ] 高校3年生の若きストライカーがこの年末、負傷者が相次ぐセレッソ大阪で貴重な経験を積んだ。 18歳のFW塩尻哲平は千葉戦の後半34分、2トップの一角で投入され、今季のJ1リーグ戦で…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465593-465593-fl",
       "pubDate": "2026-12-21T09:09:45.000Z",
       "source": "ゲキサカ（国内サッカー）",
       "sourceId": "gekisaka-domestic",
       "teams": [
-        "jef-chiba",
         "cerezo"
       ],
-      "topics": [],
+      "topics": [
+        "injury"
+      ],
       "sources": [
         {
           "name": "ゲキサカ（国内サッカー）",
           "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465454-465454-fl"
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465593-465593-fl"
         }
       ]
     },
@@ -12953,78 +12995,6 @@
           "name": "フットボールチャンネル",
           "sourceId": "footballchannel",
           "link": "https://www.footballchannel.jp/2026/11/25/post1058982/"
-        }
-      ]
-    },
-    {
-      "title": "J1首位の特別ユニが「シンプルな佇まい」 研究家が注目するデザインの魅力「移り変わる空を思わせる」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/686986",
-      "pubDate": "2026-11-24T20:10:00.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/686986"
-        }
-      ]
-    },
-    {
-      "title": "【ACLE】神戸は今大会初黒星 MFエリキ「普段しないようなミスから…」直近5試合9失点で勝ち星なし(スポニチアネックス)",
-      "summary": "◇アジア・チャンピオンズリーグエリート（ACLE） 神戸1―3コンアン・ハノイ（2026年11月24日 ハンダイスタジアム） 神戸が今大会初黒星を喫した。敵地でコンアン・ハノイ（ベトナム）に1―3完敗",
-      "link": "https://news.yahoo.co.jp/articles/5d2a03b37f2afcddd1f9f8e4c47cd33e1da704b4?source=rss",
-      "pubDate": "2026-11-24T16:26:03.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "vissel"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/5d2a03b37f2afcddd1f9f8e4c47cd33e1da704b4?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "JFLを再編、「J4」相当の新リーグ設立へ 2028―29シーズンから開幕、日本サッカー協会が方針固める【サッカー】(中日スポーツ)",
-      "summary": "日本サッカー協会が現行の日本フットボールリーグ（JFL）を再編し、2028―29シーズンからJリーグ参入を目指すチームによる「J4」相当の新リーグを設立する方針を固めたことが24日、関係者への取材で分",
-      "link": "https://news.yahoo.co.jp/articles/391b3adb6b2a3dc25059b6930455aae0d8a61b29?source=rss",
-      "pubDate": "2026-11-24T16:03:53.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/391b3adb6b2a3dc25059b6930455aae0d8a61b29?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "今季初先発のＭＦ奥川雅也が決勝弾「僕にとって重い大会」「期待に応えることができてよかった」 京都が初のＡＣＬＥ決勝トーナメント進出へ前進(スポーツ報知)",
-      "summary": "◆アジアチャンピオンズリーグエリート ▽１次リーグ第５節 京都１―０浦項（２４日、サンガスタジアム）【写真】福原遥がきたーーーっ！！夫・久保建英をスタンドから応援！ 京都がホームで浦項（韓国）に１―０",
-      "link": "https://news.yahoo.co.jp/articles/2028f3fcf88822bf175d199f5e549929063bf70b?source=rss",
-      "pubDate": "2026-11-24T15:05:04.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "sanga"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/2028f3fcf88822bf175d199f5e549929063bf70b?source=rss"
         }
       ]
     }
