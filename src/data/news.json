@@ -1,7 +1,83 @@
 {
-  "generatedAt": "2026-12-24T20:21:33.794Z",
-  "count": 676,
+  "generatedAt": "2026-12-25T00:26:28.685Z",
+  "count": 678,
   "items": [
+    {
+      "title": "佐藤龍之介 メッシがオーナーのスペイン２部エルデンセ入り確実…すでに移籍手続きを開始(東スポWEB)",
+      "summary": "スペイン1部バレンシアのMF佐藤龍之介（20）が同2部エルデンセにレンタル移籍することが確実になったとスペイン「El Partit de la Una」が報じた。 今季FC東京からバレンシアに加入した",
+      "link": "https://news.yahoo.co.jp/articles/17e5e8ae23f93b275acc5451e19a3fdbf086a312?source=rss",
+      "pubDate": "2026-12-24T23:55:24.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "fc-tokyo"
+      ],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/17e5e8ae23f93b275acc5451e19a3fdbf086a312?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "クラブユースU-18のベスト8が出揃う プレミア王者撃破のFC岐阜は前回王者の鹿島ユースと激突、準々決勝で“東京ダービー”も実現",
+      "summary": "第50回日本クラブユースサッカー選手権（U-18）大会の2回戦全8試合が24日に行われ、ベスト8が出揃った。26日に行われる準々決勝では、高円宮杯プレミアリーグ王者を破ったFC岐阜U-18が、今度は大会連覇を狙う鹿島アントラーズユースと激突…",
+      "link": "https://www.footballchannel.jp/2026/12/25/post1064202/",
+      "pubDate": "2026-12-24T22:11:27.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "antlers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/25/post1064202/"
+        }
+      ]
+    },
+    {
+      "title": "高円宮杯U-15、本日からベスト8の戦いが開幕 夏の日本一・横浜FM Jrユースは京都と激突、関東勢対決も実現",
+      "summary": "高円宮杯 JFA 第38回全日本U-15サッカー選手権大会の準決勝2試合が、本日25日に行われる。全国各地から集まった32チームによる中学年代の日本一を懸けた戦いもいよいよ大詰め。関東勢3チームと関西勢1チームが決勝進出を争う。",
+      "link": "https://www.footballchannel.jp/2026/12/25/post1064200/",
+      "pubDate": "2026-12-24T22:01:27.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "marinos"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/25/post1064200/"
+        }
+      ]
+    },
+    {
+      "title": "こんなはずじゃなかった…。今季J1、ガッカリチーム5選",
+      "summary": "2026/27シーズンの明治安田J1リーグは第20節を終え、ウインターブレイクに突入した。開幕前の下馬評とは裏腹に、苦戦を強いられているチームも少なくない。なぜ思惑どおりのシーズンを過ごせていないのだろうか。今回は、ここまで期待に応えられて…",
+      "link": "https://www.footballchannel.jp/2026/12/25/post1064150/",
+      "pubDate": "2026-12-24T21:00:27.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/25/post1064150/"
+        }
+      ]
+    },
     {
       "title": "広島に坂倉のFA移籍先ロッテから人的補償で獲得可能選手リスト 鈴木球団本部長「じっくり考えたい」(スポニチアネックス)",
       "summary": "広島・鈴木清明球団本部長がロッテから人的補償に関するプロテクト選手28人を除く獲得可能な選手のリストが24日までに届いたことを明かし「じっくり考えたい」と話した。今季の推定年俸1億4000万円でBラン",
@@ -12955,46 +13031,6 @@
           "name": "フットボールチャンネル",
           "sourceId": "footballchannel",
           "link": "https://www.footballchannel.jp/2026/11/25/post1059021/"
-        }
-      ]
-    },
-    {
-      "title": "FC東京がきらぼし銀行の本社訪問 若手3人が”お金の勉強”「向き合い方」「上手に管理し運用していく」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/686910",
-      "pubDate": "2026-11-24T23:01:00.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [
-        "fc-tokyo"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/686910"
-        }
-      ]
-    },
-    {
-      "title": "ACLE最新暫定順位、日本勢5クラブが上位6位に ヴィッセル神戸は初黒星も首位維持、柏レイソルは3位浮上 京都サンガF.C.も順位アップ",
-      "summary": "AFCチャンピオンズリーグエリート（ACLE）リーグステージ第5節の試合が11月24日に行われ、東地区の暫定順位に変動が生じた。ヴィッセル神戸は今大会初黒星を喫したものの、首位を維持。柏レイソルは3位、京都サンガF.C.は5位に浮上し、日本…",
-      "link": "https://www.footballchannel.jp/2026/11/25/post1058982/",
-      "pubDate": "2026-11-24T21:22:45.000Z",
-      "source": "フットボールチャンネル",
-      "sourceId": "footballchannel",
-      "teams": [
-        "vissel",
-        "reysol",
-        "sanga"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "フットボールチャンネル",
-          "sourceId": "footballchannel",
-          "link": "https://www.footballchannel.jp/2026/11/25/post1058982/"
         }
       ]
     }
