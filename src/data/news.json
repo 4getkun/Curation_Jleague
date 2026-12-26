@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T10:43:10.476Z",
-  "count": 670,
+  "generatedAt": "2026-12-26T16:42:35.630Z",
+  "count": 662,
   "items": [
     {
       "title": "C大阪、渡辺晋氏が新監督 J1、下位に低迷(共同通信)",
@@ -1948,6 +1948,23 @@
       ]
     },
     {
+      "title": "高校時代のプロオファーを断って筑波大へ…大分内定MF徳永涼が4年間で正解にした自らの選択",
+      "summary": "高校卒業時にもプロの道に進む選択肢はあった。それでも大学進学を選び、4年間の歳月を経てプロ入りを勝ち取った。大分トリニータに加入する筑波大MF徳永涼(4年=前橋育英高)は22日、プロ内定選手の合同記者会見に出席。大学進学を決断した当時の思い…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465664-465664-fl",
+      "pubDate": "2026-12-23T06:47:00.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465664-465664-fl"
+        }
+      ]
+    },
+    {
       "title": "ハンド判定問題にＪＦＡ審判マネジャーが見解「『こういうケースはハンドにしない』という伝達が」(東スポWEB)",
       "summary": "Jリーグのハンドの判定問題に対し、日本サッカー協会（JFA）の佐藤隆治審判マネジャーが見解を述べた。 今季はハンドが疑われるプレーがありながら、そのまま流される場面が相次ぎ、J1横浜Mのスティーブン・",
       "link": "https://news.yahoo.co.jp/articles/98089a6efe0473f84806830427dbc3c327771b8e?source=rss",
@@ -1961,26 +1978,6 @@
           "name": "Yahoo!ニュース スポーツ",
           "sourceId": "yahoo-sports",
           "link": "https://news.yahoo.co.jp/articles/98089a6efe0473f84806830427dbc3c327771b8e?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "広島vs神戸の終盤にハンドめぐる判定ミス…“支え手”と現場判断もJFA審判委「VARも介入するべきだった」",
-      "summary": "日本サッカー協会審判委員会は23日、都内でメディア向けのレフェリーブリーフィングを開催した。佐藤隆治JFA審判マネジャーはJ1第18節のサンフレッチェ広島対ヴィッセル神戸で神戸DF岩波拓也の腕にボールが当たったシーンについて、「ハンドの反則…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465660-465660-fl",
-      "pubDate": "2026-12-23T05:24:05.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [
-        "sanfrecce",
-        "vissel"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465660-465660-fl"
         }
       ]
     },
@@ -12745,161 +12742,6 @@
           "name": "日刊スポーツ（Yahoo!ニュース経由）",
           "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/8d0683e2728e67c210372bc8ddc603213f5588f1?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【ACL2】町田、スヴァイリエンに屈し今大会初黒星 元東京Ｖチアゴ・アウベスに得点奪われる(日刊スポーツ)",
-      "summary": "＜ACL2：スヴァイリエン2－0町田＞◇26日◇1次リーグG組第5節◇プノンペン（カンボジア） FC町田ゼルビアがアウェーでスヴァイリエン（カンボジア）に0－2で敗れ、今大会5戦目で初黒星を喫した。4",
-      "link": "https://news.yahoo.co.jp/articles/289f66edcdceaa363b948c04886e804c1b00543a?source=rss",
-      "pubDate": "2026-11-26T14:24:56.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "zelvia",
-        "verdy"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/289f66edcdceaa363b948c04886e804c1b00543a?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "FC町田ゼルビア、カンボジア王者に完敗…ACL2初黒星で首位通過確定は次節以降に持ち越し",
-      "summary": "FC町田ゼルビアは26日、AFCチャンピオンズリーグ2（ACL2）第5節でPKRスヴァイリエン（カンボジア）と対戦した。",
-      "link": "https://www.footballchannel.jp/2026/11/26/post1059408/",
-      "pubDate": "2026-11-26T14:07:06.000Z",
-      "source": "フットボールチャンネル",
-      "sourceId": "footballchannel",
-      "teams": [
-        "zelvia"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "フットボールチャンネル",
-          "sourceId": "footballchannel",
-          "link": "https://www.footballchannel.jp/2026/11/26/post1059408/"
-        }
-      ]
-    },
-    {
-      "title": "【広島】ドラ１山里宝 目標に「新人王」と書き込む「活躍すればそれは後々ついてくる」(日刊スポーツ)",
-      "summary": "広島からドラフト1位指名を受けた山里宝内野手（22＝亜大）が26日、都内のホテルで仮契約を結んだ。契約金1億円プラス出来高、年俸1600万円。（金額は推定）。【写真】「新人王」と目標を書いた山里宝の色",
-      "link": "https://news.yahoo.co.jp/articles/358139650c23fec40de354010dcda8ac603ecd0c?source=rss",
-      "pubDate": "2026-11-26T12:13:20.000Z",
-      "source": "日刊スポーツ（Yahoo!ニュース経由）",
-      "sourceId": "yahoo-nikkansports",
-      "teams": [
-        "sanfrecce"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "日刊スポーツ（Yahoo!ニュース経由）",
-          "sourceId": "yahoo-nikkansports",
-          "link": "https://news.yahoo.co.jp/articles/358139650c23fec40de354010dcda8ac603ecd0c?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "横浜FMとペコちゃんが夢のコラボ！ 「かわいすぎる」「神アイテムやんけ」ファン待望の商品が登場(スポーティングニュース日本版)",
-      "summary": "11月26日（木）、不二家洋菓子店は、マスコットキャラクターの「ペコちゃん」と横浜F・マリノスのコラボ商品を、横浜市・横須賀市・大和市の一部店舗で販売することを発表した。【画像】ペコちゃんがマリノスの",
-      "link": "https://news.yahoo.co.jp/articles/d30ccf6640d78eada9352d8875ada82d151072e4?source=rss",
-      "pubDate": "2026-11-26T11:37:12.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "marinos"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/d30ccf6640d78eada9352d8875ada82d151072e4?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【広島】ドラ１・山里宝が〝満額〟で仮契約「即戦力として、チームの力になるように頑張ります」(東スポWEB)",
-      "summary": "広島のドラフト1位、亜大・山里宝内野手（21・右投右打）が26日、都内で仮契約交渉を行い、出来高を含め契約金1億5000万円、年俸1600万円で仮契約を結んだ。 仮契約を終えた山里は「やっと夢の舞台で",
-      "link": "https://news.yahoo.co.jp/articles/9101b4249923438bea4f2a5c8baa73a8c94f6bf8?source=rss",
-      "pubDate": "2026-11-26T11:10:24.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "sanfrecce"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/9101b4249923438bea4f2a5c8baa73a8c94f6bf8?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【広島】ドラ１亜大・山里宝が仮契約「ワクワクが一番大きいです」走攻守３拍子そろった遊撃手(日刊スポーツ)",
-      "summary": "広島からドラフト1位指名を受けた亜大・山里宝内野手（22）が26日、都内のホテルで仮契約を結んだ。契約金1億円プラス出来高払い、年俸1600万円。走攻守3拍子そろい、大学NO・1との呼び声も高い遊撃手",
-      "link": "https://news.yahoo.co.jp/articles/7758c2240b13ee96009341853838dab0d33df598?source=rss",
-      "pubDate": "2026-11-26T11:06:06.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [
-        "sanfrecce"
-      ],
-      "topics": [
-        "contract"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/7758c2240b13ee96009341853838dab0d33df598?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "ACLEの最新順位表 J1勢がトップ4を独占「13-12-11-10-10」…第5節を終了、韓国勢が厳しい状況に",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/687330",
-      "pubDate": "2026-11-26T11:04:12.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/687330"
-        }
-      ]
-    },
-    {
-      "title": "ACLの最新順位表 J1勢がトップ4を独占「13-12-11-10-10」…第5節を終了、韓国勢が厳しい状況に(FOOTBALL ZONE)",
-      "summary": "AFCチャンピオンズリーグエリート（ACLE）のリーグフェーズ第5節が11月24日、25日に行われ最新の順位表が確定した。アジアの舞台でJ1勢が躍進し、上位を独占している。【表】J1勢が上位を独占…A",
-      "link": "https://news.yahoo.co.jp/articles/917cf0add3bd962ef87e9e924fac22dd545c7151?source=rss",
-      "pubDate": "2026-11-26T11:04:12.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/917cf0add3bd962ef87e9e924fac22dd545c7151?source=rss"
         }
       ]
     }
