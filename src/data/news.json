@@ -1,7 +1,178 @@
 {
-  "generatedAt": "2026-12-26T03:46:09.203Z",
-  "count": 667,
+  "generatedAt": "2026-12-26T10:43:10.476Z",
+  "count": 670,
   "items": [
+    {
+      "title": "C大阪、渡辺晋氏が新監督 J1、下位に低迷(共同通信)",
+      "summary": "J1のC大阪は26日、かつて仙台などを指揮した渡辺晋氏（53）が新監督に就任すると発表した。今季からスペイン出身のパブロ・マチン監督がチームを率いていたが、リーグ下位に低迷して今月15日に退任。現在、",
+      "link": "https://news.yahoo.co.jp/articles/fa5867f95609b788023fed814ffa68bcdbbddef1?source=rss",
+      "pubDate": "2026-12-26T10:30:46.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "cerezo"
+      ],
+      "topics": [
+        "personnel"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/fa5867f95609b788023fed814ffa68bcdbbddef1?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "J1クラブファン衝撃「ついに世界地図キター！」 “映える”デザインの限定ユニが「個人的No.1かも」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/692531",
+      "pubDate": "2026-12-26T09:10:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/692531"
+        }
+      ]
+    },
+    {
+      "title": "【広島】辰見鴻之介「もう１回、侍ジャパンに」母校の恩師井上監督にシーズンを報告し決意あらた(日刊スポーツ)",
+      "summary": "広島辰見鴻之介内野手（26）が、代表再選出に意欲を示した。 移籍1年目に代走での歴代最多盗塁を更新。シーズン終了後には侍ジャパンにも初選出された。今月中旬から練習拠点を地元福岡に移し、母校・香住丘の恩",
+      "link": "https://news.yahoo.co.jp/articles/8cc825bc84584391b14778cfa803e23bbebb9b1d?source=rss",
+      "pubDate": "2026-12-26T09:09:06.000Z",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
+      "teams": [
+        "sanfrecce"
+      ],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
+          "link": "https://news.yahoo.co.jp/articles/8cc825bc84584391b14778cfa803e23bbebb9b1d?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "セレッソ大阪、渡邉晋新監督の就任を発表！「あるべき姿を取り戻し、いるべき場所へ必ず引き上げる」",
+      "summary": "セレッソ大阪は26日、渡邉晋氏が新監督に就任することを発表した。現在ライセンス審査および登録手続き中であり、これらの手続きが完了次第、正式就任となる。",
+      "link": "https://www.footballchannel.jp/2026/12/26/post1064402/",
+      "pubDate": "2026-12-26T08:28:27.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "cerezo"
+      ],
+      "topics": [
+        "personnel"
+      ],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/26/post1064402/"
+        }
+      ]
+    },
+    {
+      "title": "18位・C大阪、渡邉晋氏の監督就任を発表 仙台や山形で監督歴「いるべき場所へ必ず引き上げる」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/692551",
+      "pubDate": "2026-12-26T08:02:37.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [
+        "cerezo"
+      ],
+      "topics": [
+        "personnel"
+      ],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/692551"
+        }
+      ]
+    },
+    {
+      "title": "クラブユースU-18ベスト4出揃う！連覇狙う鹿島は快進撃の岐阜に7発圧勝、東京ダービーはPK戦の末にFC東京が制す",
+      "summary": "第50回日本クラブユースサッカー選手権（U-18）大会は26日、各地で準々決勝4試合が行われ、ベスト4が出揃った。連覇を狙う鹿島アントラーズユースは、快進撃を見せていたFC岐阜U-18に7-0と大勝し、準決勝へ駒を進めた。",
+      "link": "https://www.footballchannel.jp/2026/12/26/post1064391/",
+      "pubDate": "2026-12-26T08:01:25.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "fc-tokyo"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/26/post1064391/"
+        }
+      ]
+    },
+    {
+      "title": "J1限定ユニが「インテルマイアミみたい」 クラブカラー×黒のオシャレデザイン「ミズノ史上一番好き」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/692526",
+      "pubDate": "2026-12-26T07:10:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/692526"
+        }
+      ]
+    },
+    {
+      "title": "代表OBも驚愕「規格外のポテンシャル」 逸材DFがJ1名門で主力定着へ「末恐ろしい17歳」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/692524",
+      "pubDate": "2026-12-26T06:10:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/692524"
+        }
+      ]
+    },
+    {
+      "title": "Jリーグ月間表彰で珍事「難易度高い」 “まさかの選手”が受賞に喝采「ゴールはみんなで守るもの」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/692503",
+      "pubDate": "2026-12-26T03:50:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/692503"
+        }
+      ]
+    },
     {
       "title": "J1鹿島が練習拠点移転を断念 潮来市へ検討も事業費膨張(共同通信)",
       "summary": "サッカーJ1鹿島アントラーズは26日、チームの練習拠点であるクラブハウスの移転を断念したと明らかにした。老朽化のため現在立地する茨城県鹿嶋市から同県潮来市に移すことを検討していたが、資材価格の高騰など",
@@ -1794,6 +1965,26 @@
       ]
     },
     {
+      "title": "広島vs神戸の終盤にハンドめぐる判定ミス…“支え手”と現場判断もJFA審判委「VARも介入するべきだった」",
+      "summary": "日本サッカー協会審判委員会は23日、都内でメディア向けのレフェリーブリーフィングを開催した。佐藤隆治JFA審判マネジャーはJ1第18節のサンフレッチェ広島対ヴィッセル神戸で神戸DF岩波拓也の腕にボールが当たったシーンについて、「ハンドの反則…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465660-465660-fl",
+      "pubDate": "2026-12-23T05:24:05.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [
+        "sanfrecce",
+        "vissel"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465660-465660-fl"
+        }
+      ]
+    },
+    {
       "title": "一度はPK、その後はオフサイド。なぜ両方の判定が覆ったのか？ 京都対千葉で起きたVAR判定の舞台裏",
       "summary": "日本サッカー協会（JFA）は23日、レフェリーブリーフィングを開催した。2026/27明治安田J1リーグ第19節、京都サンガF.C.対ジェフユナイテッド千葉では、一度はPK、その後はオフサイドとされた判定がいずれも覆る場面があった。佐藤隆治…",
       "link": "https://www.footballchannel.jp/2026/12/23/post1063759/",
@@ -1976,28 +2167,6 @@
           "name": "FOOTBALL ZONE",
           "sourceId": "football-zone",
           "link": "https://www.football-zone.net/archives/692063"
-        }
-      ]
-    },
-    {
-      "title": "水戸DF真瀬拓海が京都に完全移籍「新たな挑戦をするという決断に後悔はありません」",
-      "summary": "京都サンガF.C.は22日、水戸ホーリーホックDF真瀬拓海の完全移籍加入を発表した。背番号は52を着ける 真瀬はクラブを通じ、「水戸ホーリーホックから加入することになりました。真瀬拓海です。京都サンガF.C.の勝利に貢献出来るように全力で戦…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465653-465653-fl",
-      "pubDate": "2026-12-23T01:45:19.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [
-        "hollyhock",
-        "sanga"
-      ],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465653-465653-fl"
         }
       ]
     },
@@ -12731,118 +12900,6 @@
           "name": "Yahoo!ニュース スポーツ",
           "sourceId": "yahoo-sports",
           "link": "https://news.yahoo.co.jp/articles/917cf0add3bd962ef87e9e924fac22dd545c7151?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "途絶えた連続記録「いずれわかっていた」 J1天王山、主将が語った「本当に評価されるべき」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/687275",
-      "pubDate": "2026-11-26T10:10:00.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/687275"
-        }
-      ]
-    },
-    {
-      "title": "鈴木優磨が韓国人FWを仲裁…ACLEで一触即発の事態 激昂の場面を現地報道「落ち着かせた」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/687311",
-      "pubDate": "2026-11-26T09:10:00.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/687311"
-        }
-      ]
-    },
-    {
-      "title": "サンフレッチェ広島の狙いは的中していた。それでもFC東京が5分間で逆転できた理由。J1首位攻防戦を検証",
-      "summary": "明治安田J1リーグ第16節が25日に行われ、首位FC東京と2位サンフレッチェ広島の直接対決は2-2のドローに終わった。J1新記録となる10試合連続無失点を継続していたFC東京に対し、広島は普段よりも低い位置に守備ブロックを形成。前半は先制点…",
-      "link": "https://www.footballchannel.jp/2026/11/26/post1059337/",
-      "pubDate": "2026-11-26T08:30:25.000Z",
-      "source": "フットボールチャンネル",
-      "sourceId": "footballchannel",
-      "teams": [
-        "sanfrecce",
-        "fc-tokyo"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "フットボールチャンネル",
-          "sourceId": "footballchannel",
-          "link": "https://www.footballchannel.jp/2026/11/26/post1059337/"
-        }
-      ]
-    },
-    {
-      "title": "移籍破談、代表落選…「もう過去を振り返ってもしょうがない」。サンフレッチェ広島・大迫敬介が再び日の丸を背負うために。果たせなかった恩返し【コラム】",
-      "summary": "今夏の欧州移籍が破談となり、FIFAワールドカップ（W杯）後はサッカー日本代表からも外れているサンフレッチェ広島のGK大迫敬介。25日の首位FC東京との直接対決では、2失点への反省を口にしながらも、勝ち点1を前向きに受け止めた。広島での定位…",
-      "link": "https://www.footballchannel.jp/2026/11/26/post1059352/",
-      "pubDate": "2026-11-26T07:51:42.000Z",
-      "source": "フットボールチャンネル",
-      "sourceId": "footballchannel",
-      "teams": [
-        "sanfrecce"
-      ],
-      "topics": [
-        "trade",
-        "national-team"
-      ],
-      "sources": [
-        {
-          "name": "フットボールチャンネル",
-          "sourceId": "footballchannel",
-          "link": "https://www.footballchannel.jp/2026/11/26/post1059352/"
-        }
-      ]
-    },
-    {
-      "title": "衝撃のゴラッソで決勝点！ 横浜F・マリノスFW遠野大弥のゴールが凄すぎる！ 1得点1アシストの活躍で逆転勝利に貢献",
-      "summary": "横浜F・マリノスは25日、2026/27明治安田J1リーグ第16節でアビスパ福岡と対戦し、2-1の逆転勝利を収めた。マリノスに所属するFW遠野大弥が衝撃のゴラッソで決勝ゴールを奪い、チームを勝利に導いている。",
-      "link": "https://www.footballchannel.jp/2026/11/26/post1059360/",
-      "pubDate": "2026-11-26T07:50:07.000Z",
-      "source": "フットボールチャンネル",
-      "sourceId": "footballchannel",
-      "teams": [
-        "marinos"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "フットボールチャンネル",
-          "sourceId": "footballchannel",
-          "link": "https://www.footballchannel.jp/2026/11/26/post1059360/"
-        }
-      ]
-    },
-    {
-      "title": "J1のゴラッソが「ガチでパヴァールやんけ」 古巣相手に衝撃…蘇った8年前「そんなの打てたんかい！」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/687248",
-      "pubDate": "2026-11-26T04:30:00.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/687248"
         }
       ]
     }
