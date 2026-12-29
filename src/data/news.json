@@ -1,7 +1,82 @@
 {
-  "generatedAt": "2026-12-28T21:15:17.136Z",
-  "count": 677,
+  "generatedAt": "2026-12-29T03:48:53.879Z",
+  "count": 675,
   "items": [
+    {
+      "title": "最も盛り上がったのは？ 天皇杯決勝、観客動員数ランキング9位。37大会ぶりの日本一！ その年のJ1出場わずか5試合のDFが決勝弾(フットボールチャンネル)",
+      "summary": "長らく元日の国立競技場での開催が定着していた天皇杯決勝。時代とともに会場や開催時期は変化してきたが、一発勝負でタイトルが決まる大舞台には、多くのサッカーファンが詰めかける。では、最も多くの観客を集めた",
+      "link": "https://news.yahoo.co.jp/articles/3e8818f7ef52e66c0e53ea5d625b3fbb3674be25?source=rss",
+      "pubDate": "2026-12-29T03:10:30.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/3e8818f7ef52e66c0e53ea5d625b3fbb3674be25?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "J1最新順位、冬季中断前に最も好調だったクラブは？ G大阪が直近5試合で唯一の勝ち点2桁、千葉も3連勝で猛追",
+      "summary": "明治安田J1リーグは12月19日に年内最終節となる第20節を終え、ウインターブレイクに突入した。19試合連続無敗のFC東京が2位サンフレッチェ広島に勝ち点7差をつけて首位に立っているが、冬季中断前に最も好調だったのはどのクラブだったのだろう…",
+      "link": "https://www.footballchannel.jp/2026/12/29/post1064631/",
+      "pubDate": "2026-12-29T02:30:20.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "gamba",
+        "jef-chiba"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/29/post1064631/"
+        }
+      ]
+    },
+    {
+      "title": "クロアチア人の大型ボランチは「神戸移籍が近づいた」 夏は実現せず…去就を現地報道「1月の退団を歓迎」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/692926",
+      "pubDate": "2026-12-29T02:30:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [
+        "vissel"
+      ],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/692926"
+        }
+      ]
+    },
+    {
+      "title": "韓国リーグ史上初の日本人監督が誕生へ J1コーチが就任間近と現地報道「毎回検討の段階で止まっていた」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/692893",
+      "pubDate": "2026-12-29T00:52:58.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/692893"
+        }
+      ]
+    },
     {
       "title": "最も盛り上がったのは？ 天皇杯決勝、観客動員数ランキング1～10位",
       "summary": "長らく元日の国立競技場での開催が定着していた天皇杯決勝。時代とともに会場や開催時期は変化してきたが、一発勝負でタイトルが決まる大舞台には、多くのサッカーファンが詰めかける。では、最も多くの観客を集めたのはどの試合だったのか。今回は2006年…",
@@ -12942,117 +13017,6 @@
           "name": "FOOTBALL ZONE",
           "sourceId": "football-zone",
           "link": "https://www.football-zone.net/archives/687904"
-        }
-      ]
-    },
-    {
-      "title": "J1川崎、長崎戦でのサポーター問題行為を謝罪 柵の上で1人が飛び跳ねる…事実確認次第で処分へ",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/687811",
-      "pubDate": "2026-11-29T03:34:46.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [
-        "frontale"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/687811"
-        }
-      ]
-    },
-    {
-      "title": "元Jリーグ助っ人が引退「幸せです」 1部昇格とともに…「思い出深い瞬間が沢山あります」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/687772",
-      "pubDate": "2026-11-29T01:11:24.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [],
-      "topics": [
-        "retirement"
-      ],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/687772"
-        }
-      ]
-    },
-    {
-      "title": "元Jリーグ助っ人が引退「幸せです」 1部昇格とともに…「思い出深い瞬間が沢山あります」(FOOTBALL ZONE)",
-      "summary": "ブラジル2部ヴィラ・ノヴァのFWラファエル・シルバは現地時間11月28日、1部昇格を決めた節目のタイミングで現役引退を決断した。現地メディア「マイス・ゴイアス」は「困難な1年」と表現し、膝の負傷を乗り",
-      "link": "https://news.yahoo.co.jp/articles/909f3892a8389bb2e5feaf194f68266961e18a51?source=rss",
-      "pubDate": "2026-11-29T01:11:24.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [
-        "injury",
-        "retirement"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/909f3892a8389bb2e5feaf194f68266961e18a51?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【今日のJリーグ】11月29日の明治安田Jリーグ キックオフ時間・放送予定・対戦カードは？(フットボールチャンネル)",
-      "summary": "明治安田Jリーグは29日、J1が5試合、J2が9試合、J3が9試合開催される。キックオフ時間や放送予定、対戦カードなどは以下の通り。Jリーグ｜順位表・試合日程・結果・移籍情報・得点ランキング・アシスト",
-      "link": "https://news.yahoo.co.jp/articles/8de540969df43f3e8579058cbfe8d5345c7a35bb?source=rss",
-      "pubDate": "2026-11-29T01:00:12.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
-      "teams": [],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/8de540969df43f3e8579058cbfe8d5345c7a35bb?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "【今日のJリーグ】11月29日の明治安田Jリーグ キックオフ時間・放送予定・対戦カードは？",
-      "summary": "明治安田Jリーグは29日、J1が5試合、J2が9試合、J3が9試合開催される。キックオフ時間や放送予定、対戦カードなどは以下の通り。",
-      "link": "https://www.footballchannel.jp/2026/11/29/post1059490/",
-      "pubDate": "2026-11-29T01:00:00.000Z",
-      "source": "フットボールチャンネル",
-      "sourceId": "footballchannel",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "フットボールチャンネル",
-          "sourceId": "footballchannel",
-          "link": "https://www.footballchannel.jp/2026/11/29/post1059490/"
-        }
-      ]
-    },
-    {
-      "title": "J1暫定順位の「12位から下やばすぎるな」 中位と降格圏の差がわずか“4”の混戦「全然安心できない」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/687690",
-      "pubDate": "2026-11-28T21:20:00.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/687690"
         }
       ]
     }
