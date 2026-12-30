@@ -1,7 +1,246 @@
 {
-  "generatedAt": "2026-12-30T00:52:09.048Z",
-  "count": 668,
+  "generatedAt": "2026-12-30T07:28:51.647Z",
+  "count": 677,
   "items": [
+    {
+      "title": "「ずっとアントラーズにいたい」小笠原満男に憧れた少年がプロへ…鹿島ユース主将MF平島大悟が連覇で有終の美(ゲキサカ)",
+      "summary": "[12.29 クラブユース選手権U-18 決勝 鹿島ユース 5-1 FC東京U-18 Eピース] 大好きなクラブでプロサッカー選手としてのキャリアをスタートさせる。来年1月からのトップチーム昇格が決ま",
+      "link": "https://news.yahoo.co.jp/articles/ce2406c2753825fae53b2d40fa57ecb8b8734208?source=rss",
+      "pubDate": "2026-12-30T07:16:01.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "antlers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/ce2406c2753825fae53b2d40fa57ecb8b8734208?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "G大阪・明神智和監督「ブレることない」6年ぶり元日の天皇杯決勝も不動心 (スポニチアネックス)",
+      "summary": "G大阪は30日、吹田市内の練習場で非公開練習を行った。27年1月1日に天皇杯決勝・鹿島戦（MUFG国立）。明神智和監督は「いかに普段の自分たちをどれだけ出せるか。そこだけ」と静かに闘志を燃やした。 現",
+      "link": "https://news.yahoo.co.jp/articles/4f26e139092f19c26aba6c203925b8b8636486a5?source=rss",
+      "pubDate": "2026-12-30T07:11:33.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "gamba"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/4f26e139092f19c26aba6c203925b8b8636486a5?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【B.PREMIER：琉球ゴールデンキングス対千葉ジェッツ】得点源を欠く千葉がシュート力が武器の新戦力を加えた琉球に挑む(J SPORTS)",
+      "summary": "過去にB1制覇と天皇杯優勝を経験しているチーム同士による今季初対戦。",
+      "link": "https://news.yahoo.co.jp/articles/76edc941688f289911c3a3d0377529ef522dc7e7?source=rss",
+      "pubDate": "2026-12-30T07:00:00.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "jef-chiba"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/76edc941688f289911c3a3d0377529ef522dc7e7?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "J1クラブが大型補強「すごい大物きたー！」 現役代表が加入…強靭なフィジカルを自負「心強い」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/693135",
+      "pubDate": "2026-12-30T04:10:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/693135"
+        }
+      ]
+    },
+    {
+      "title": "｢空中戦や競り合いでは絶対相手に負けない｣ファジアーノ岡山、25歳の韓国代表DFチョ・ヒョンテクの完全移籍での加入を発表",
+      "summary": "J1リーグのファジアーノ岡山は30日、韓国Kリーグの蔚山HD FCから25歳の韓国代表DFチョ・ヒョンテクが完全移籍で加入することを発表した。クラブ公式サイトで伝えられている。Kリーグ屈指の左サイドバックがJリーグ初挑戦となる。",
+      "link": "https://www.footballchannel.jp/2026/12/30/post1064962/",
+      "pubDate": "2026-12-30T03:17:00.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "fagiano"
+      ],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/30/post1064962/"
+        }
+      ]
+    },
+    {
+      "title": "J1最新順位、冬季中断前に苦戦したクラブは？ 浦和は8戦未勝利、C大阪も6戦白星なし 最下位福岡は直近5試合で勝ち点わずか1",
+      "summary": "明治安田J1リーグは12月19日に年内最終節となる第20節を終え、ウインターブレイクに突入した。冬季中断前の直近5試合では、ガンバ大阪がリーグ最多の勝ち点13を獲得した一方で、浦和レッズやセレッソ大阪など5クラブが勝ち点3以下にとどまってい…",
+      "link": "https://www.footballchannel.jp/2026/12/30/post1064667/",
+      "pubDate": "2026-12-30T03:10:56.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "reds",
+        "cerezo",
+        "avispa"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/30/post1064667/"
+        }
+      ]
+    },
+    {
+      "title": "J1順位表の変動「上位の顔ぶれ変わらず」 浦和失速で混沌「千葉、ガンバの追い上げがすごい」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/693125",
+      "pubDate": "2026-12-30T03:10:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [
+        "reds",
+        "jef-chiba",
+        "gamba"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/693125"
+        }
+      ]
+    },
+    {
+      "title": "J1岡山、韓国代表DFチョ・ヒョンテク獲得を発表 完全移籍で加入「空中戦や競り合いでは絶対負けない」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/693127",
+      "pubDate": "2026-12-30T03:02:59.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [
+        "fagiano"
+      ],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/693127"
+        }
+      ]
+    },
+    {
+      "title": "天皇杯ゴール後の歓声が「プレミアすぎる」 スタジアム騒然の”音”に脚光「これめっちゃ思った」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/693112",
+      "pubDate": "2026-12-30T02:30:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/693112"
+        }
+      ]
+    },
+    {
+      "title": "ベトナム代表FWに「FC東京、神戸、浦和が関心」 J1で争奪戦か…現地報道「多額の投資を打診」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/693106",
+      "pubDate": "2026-12-30T02:10:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [
+        "fc-tokyo",
+        "vissel",
+        "reds"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/693106"
+        }
+      ]
+    },
+    {
+      "title": "水戸ホーリーホックが韓国からFWを獲得！ ザスパ群馬がDFを補強【29日のJリーグ移籍情報まとめ】",
+      "summary": "明治安田Jリーグの各クラブ（J1〜J3までの全60クラブ）は、移籍情報を随時発表している。2026年●月●日に発表された最新の新加入、退団情報などは以下の通り。",
+      "link": "https://www.footballchannel.jp/2026/12/30/post1064936/",
+      "pubDate": "2026-12-30T02:00:40.000Z",
+      "source": "フットボールチャンネル",
+      "sourceId": "footballchannel",
+      "teams": [
+        "hollyhock"
+      ],
+      "topics": [
+        "trade",
+        "signing"
+      ],
+      "sources": [
+        {
+          "name": "フットボールチャンネル",
+          "sourceId": "footballchannel",
+          "link": "https://www.footballchannel.jp/2026/12/30/post1064936/"
+        }
+      ]
+    },
+    {
+      "title": "日本人が韓国リーグ史上初の監督就任 京都の戸田コーチが韓国2部を指揮へ…横浜FMの迫井コーチも加入",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/693095",
+      "pubDate": "2026-12-30T01:04:38.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [
+        "marinos"
+      ],
+      "topics": [
+        "personnel"
+      ],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/693095"
+        }
+      ]
+    },
     {
       "title": "【移籍情報】群馬がDF山本龍平を完全移籍で獲得「ザスパの目標のため…」 今季山口でJ3リーグ6試合出場 ｜ Jリーグ(DAZN News)",
       "summary": "【国内サッカー 最新ニュース＆移籍情報】ザスパ群馬は12月29日、レノファ山口FCよりDF山本龍平が完全移籍にて加入することをクラブ公式サイト上で発表した。【ハイライト】群馬 vs 鳥取 ｜ 第22節",
@@ -1148,6 +1387,26 @@
       ]
     },
     {
+      "title": "天皇杯の決勝カード決定! 鹿島が17歳DF元砂のプロ初弾で横浜FC撃破&G大阪の待つファイナルへ",
+      "summary": "[12.27 天皇杯準決勝 鹿島 1-0 横浜FC フクアリ] 天皇杯準決勝が27日に行われ、鹿島アントラーズ(J1)はフクダ電子アリーナで横浜FC(J2)に1-0で勝利した。準優勝だった2019年度以来のファイナル進出。決勝は来年1月1日…",
+      "link": "https://web.gekisaka.jp/news/emperorscup/detail/?465941-465941-fl",
+      "pubDate": "2026-12-27T07:58:49.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [
+        "antlers",
+        "gamba"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/emperorscup/detail/?465941-465941-fl"
+        }
+      ]
+    },
+    {
       "title": "鹿島がG大阪の待つ天皇杯決勝へ進出 17歳の元砂がプロ初ゴールで決勝弾…快進撃の横浜FCは準決勝で涙",
       "summary": "",
       "link": "https://www.football-zone.net/archives/692665",
@@ -1387,6 +1646,26 @@
           "name": "フットボールチャンネル",
           "sourceId": "footballchannel",
           "link": "https://www.footballchannel.jp/2026/12/27/post1064524/"
+        }
+      ]
+    },
+    {
+      "title": "岡崎慎司氏「本当に感謝」引退試合の地上波生中継が決定",
+      "summary": "テレビ静岡(フジテレビ系列)は26日、元日本代表FW岡崎慎司氏の引退試合について、地上波生中継が決定したことを発表した。 引退試合は2027年1月16日(土)13時からIAIスタジアム日本平で開催。テレしずのほか、DAZNでもライブ配信され…",
+      "link": "https://web.gekisaka.jp/news/soccer/detail/?465924-465924-fl",
+      "pubDate": "2026-12-27T01:59:09.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [],
+      "topics": [
+        "national-team",
+        "retirement"
+      ],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/soccer/detail/?465924-465924-fl"
         }
       ]
     },
@@ -2143,6 +2422,25 @@
       ]
     },
     {
+      "title": "鳥取、いわきDFヒョン・ウビンの期限付き移籍加入を発表…今年途中から地域リーグに期限付き移籍",
+      "summary": "ガイナーレ鳥取は25日、いわきFCのDFヒョン・ウビンの期限付き移籍加入を発表した。今年6月からヴェロスクロノス都農(九州リーグ)に期限付き移籍していた。なお、背番号は33を着ける。 ヒョン・ウビンはクラブを通じ、「はじめましてガイナーレ鳥…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465792-465792-fl",
+      "pubDate": "2026-12-25T05:06:27.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465792-465792-fl"
+        }
+      ]
+    },
+    {
       "title": "J1最下位の福岡、中央大FW北浜琉星との契約見送りを発表 1年前に加入内定も「双方合意のうえ本契約を締結しない」",
       "summary": "",
       "link": "https://www.football-zone.net/archives/692408",
@@ -2200,46 +2498,6 @@
           "name": "フットボールチャンネル",
           "sourceId": "footballchannel",
           "link": "https://www.footballchannel.jp/2026/12/25/post1064230/"
-        }
-      ]
-    },
-    {
-      "title": "京都MF本田風智が栃木Cに期限付き移籍「自分の持てる力をすべて発揮します!」",
-      "summary": "栃木シティFCは25日、京都サンガF.C.のMF本田風智の期限付き移籍加入を発表した。期限付き移籍期間は27年6月30日までとなる。 栃木CではFW登録となる本田はクラブを通じ、「栃木シティの皆さん、初めまして!京都サンガF.C.から期限付…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465785-465785-fl",
-      "pubDate": "2026-12-25T03:55:54.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [
-        "sanga"
-      ],
-      "topics": [
-        "trade"
-      ],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465785-465785-fl"
-        }
-      ]
-    },
-    {
-      "title": "【第45節後半】#これがゲキサカのやり方【ボケサカ】",
-      "summary": "もしも出井さんがサッカークラブのオーナーになったら誰を補強する? 2人の妄想トークは監督人事にまで膨らんで……。『ヤーレンズの一生ボケても怒られないサッカーの話 powered by ゲキサカ』は、お笑いコンビのヤーレンズがパーソナリティを…",
-      "link": "https://web.gekisaka.jp/news/soccer/detail/?465633-465633-fl",
-      "pubDate": "2026-12-25T03:05:00.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [],
-      "topics": [
-        "personnel"
-      ],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/soccer/detail/?465633-465633-fl"
         }
       ]
     },
@@ -2456,26 +2714,6 @@
           "name": "Yahoo!ニュース スポーツ",
           "sourceId": "yahoo-sports",
           "link": "https://news.yahoo.co.jp/articles/bb92d6425fa8c8f5b20ebc5e6ee27775c10ae6c5?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "町田vs柏 試合記録",
-      "summary": "【天皇杯準々決勝】(Gスタ)町田 1-4(前半1-3)柏[町]西村拓真(42分)[柏]小泉佳穂(8分)、山内日向汰(15分)、藤尾翔太(25分)、細谷真大(86分)[町]岡村大八(71分)主審:上田益也副審:長谷川雅、森川浩次├町田、天皇杯…",
-      "link": "https://web.gekisaka.jp/news/emperorscup/detail/?465686-465686-fl",
-      "pubDate": "2026-12-24T13:07:44.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [
-        "zelvia",
-        "reysol"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/emperorscup/detail/?465686-465686-fl"
         }
       ]
     },
@@ -12831,61 +13069,6 @@
           "name": "FOOTBALL ZONE",
           "sourceId": "football-zone",
           "link": "https://www.football-zone.net/archives/688079"
-        }
-      ]
-    },
-    {
-      "title": "午前10時に「突然の発表」 J3で監督解任→J1に“電撃加入”「そんなことあるんや」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/688000",
-      "pubDate": "2026-11-30T01:45:42.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [],
-      "topics": [
-        "personnel"
-      ],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/688000"
-        }
-      ]
-    },
-    {
-      "title": "町田の黒田監督、切実な訴え「心は泣いています」 過密日程に悲痛な言葉「不安も感じている」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/687979",
-      "pubDate": "2026-11-30T01:30:00.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [
-        "zelvia"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/687979"
-        }
-      ]
-    },
-    {
-      "title": "J1の最新順位表「上位陣点取りすぎ」 下位で大混戦…降格圏脱出も「もちろん安心できない」",
-      "summary": "",
-      "link": "https://www.football-zone.net/archives/687988",
-      "pubDate": "2026-11-30T00:56:56.000Z",
-      "source": "FOOTBALL ZONE",
-      "sourceId": "football-zone",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "FOOTBALL ZONE",
-          "sourceId": "football-zone",
-          "link": "https://www.football-zone.net/archives/687988"
         }
       ]
     }
