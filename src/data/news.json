@@ -1,7 +1,188 @@
 {
-  "generatedAt": "2027-01-01T11:34:38.425Z",
-  "count": 705,
+  "generatedAt": "2027-01-01T19:13:20.118Z",
+  "count": 714,
   "items": [
+    {
+      "title": "G大阪 ヨルダン代表DFヤザン獲得が濃厚 2年連続Kリーグベスト11(スポニチアネックス)",
+      "summary": "G大阪が新戦力としてFCソウルのヨルダン代表DFヤザン・アルアラブ（30）の獲得に乗り出していることが1日、分かった。完全移籍で交渉は細部を詰める段階という。【写真あり】植中朝日「自分の技術不足です」",
+      "link": "https://news.yahoo.co.jp/articles/7637abf2247d893340e9a22322f0a5f0084449c5?source=rss",
+      "pubDate": "2027-01-01T15:00:00.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "gamba"
+      ],
+      "topics": [
+        "trade"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/7637abf2247d893340e9a22322f0a5f0084449c5?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【天皇杯】柴崎岳 Ｊ１鹿島の〝常勝軍団〟たる理由力説「優勝したい思いが一番強いクラブ」(東スポWEB)",
+      "summary": "J1鹿島の元日本代表MF柴崎岳（34）が、〝常勝軍団〟たる理由を力説した。 鹿島は1日、PK戦までもつれ込んだJ1G大阪との天皇杯決勝（MUFG国立）を制し、今季初タイトル。主要タイトル通算22冠目と",
+      "link": "https://news.yahoo.co.jp/articles/76c9d981e456abb5644c7cc48aee5046d59acd01?source=rss",
+      "pubDate": "2027-01-01T14:00:34.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "antlers"
+      ],
+      "topics": [
+        "national-team"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/76c9d981e456abb5644c7cc48aee5046d59acd01?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "G大阪FWイッサム・ジェバリが28年夏まで契約延長 母国チュニジアから関心も契約全うする覚悟(スポニチアネックス)",
+      "summary": "G大阪FWイッサム・ジェバリ（35）が28年夏まで契約を延長していたことが1日までに分かった。複数の関係者が明かした。【写真あり】明神智和監督は選手称えるも…「最後の得点を取ることが課題」 クラブ通算",
+      "link": "https://news.yahoo.co.jp/articles/3c03fbe2e7e4446b90ead483a9d05f1693441a72?source=rss",
+      "pubDate": "2027-01-01T14:00:00.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "gamba"
+      ],
+      "topics": [
+        "contract"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/3c03fbe2e7e4446b90ead483a9d05f1693441a72?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【日本代表】大岩監督 Ｊ１鹿島の17歳・元砂ら若手を注視…選手見極めは年齢問わず「フラットに」(東スポWEB)",
+      "summary": "J1鹿島の期待の若手が日の丸を背負う日もそう遠くはないかもしれない――。日本代表およびU－22日本代表を兼任で率いる大岩剛監督が1日、鹿島がG大阪に勝利した天皇杯決勝（MUFG国立）を視察した。【写真",
+      "link": "https://news.yahoo.co.jp/articles/f45ff4df3527a02c35d7c881ce0d504dd737eabf?source=rss",
+      "pubDate": "2027-01-01T13:55:26.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "antlers"
+      ],
+      "topics": [
+        "national-team"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/f45ff4df3527a02c35d7c881ce0d504dd737eabf?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【G大阪】成長株の池谷銀姿郎は「すごく幸せ。だからやっぱりタイトルがほしかった」。焼きつけた感情と、突きつけられた3つの「足りない力」と(サッカーマガジンWeb)",
+      "summary": "1月1日の天皇杯JFA第106回全日本サッカー選手権決勝で、ガンバ大阪は鹿島アントラーズにPK戦の末に後塵を拝してタイトルを逃した。今季、ぐんぐんと成長を続ける池谷銀姿郎にとって、「負けた」わけではな",
+      "link": "https://news.yahoo.co.jp/articles/474af47562081aae2316f37a5fe6b2cb4694ba9a?source=rss",
+      "pubDate": "2027-01-01T13:35:51.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "gamba"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/474af47562081aae2316f37a5fe6b2cb4694ba9a?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "「まだまだ獲りたい」10大会ぶりの天皇杯制覇。鹿島の10番・柴崎岳が改めて抱いたタイトルへの渇望(SOCCER DIGEST Web)",
+      "summary": "鹿島アントラーズは１月１日、天皇杯の決勝でガンバ大阪とMUFGスタジアム（国立競技場）で対戦。０－０で突入した延長戦でも決着がつかず、PK戦を４－３で制し、10大会ぶり６度目の優勝を果たした。【画像】",
+      "link": "https://news.yahoo.co.jp/articles/04e9bc8207ec491570986ba8ea9a08c11ca5fe84?source=rss",
+      "pubDate": "2027-01-01T13:14:00.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "antlers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/04e9bc8207ec491570986ba8ea9a08c11ca5fe84?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "信頼を掴んだ12月、池谷銀姿郎が定位置を確保したG大阪は7戦690分でわずか失点2…それでも届かなかった頂点「まだまだ力不足」(ゲキサカ)",
+      "summary": "[1.1 天皇杯決勝 鹿島 0-0(PK4-3) G大阪 国立] いつもより言葉を探す時間が長かった。取材エリアで足を止めてくれたガンバ大阪のDF池谷銀姿郎は、一つひとつの言葉を選びながら、今の思いを",
+      "link": "https://news.yahoo.co.jp/articles/cb7dcacdfcaa833b73206a48e6595bbc38911506?source=rss",
+      "pubDate": "2027-01-01T12:53:01.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "gamba"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/cb7dcacdfcaa833b73206a48e6595bbc38911506?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【天皇杯】前日に“魂のミーティング” 鹿島MF柴崎岳「さらに良いタイトルはまだまだある」4冠へ意欲(スポニチアネックス)",
+      "summary": "◇サッカー天皇杯決勝 鹿島0―0（PK4―3）G大阪（2027年1月1日 MUFG国立）【写真あり】「中継に映り込んだ美女は誰？」韓国メディアも大注目した日本代表の美人妻 鹿島がG大阪との死闘を制し、",
+      "link": "https://news.yahoo.co.jp/articles/7c38fe8b30b7f19117cc75a3d53b3c6674ae1bae?source=rss",
+      "pubDate": "2027-01-01T12:39:14.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "antlers"
+      ],
+      "topics": [
+        "national-team"
+      ],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/7c38fe8b30b7f19117cc75a3d53b3c6674ae1bae?source=rss"
+        }
+      ]
+    },
+    {
+      "title": "【鹿島】新時代Vのアイコンは元砂晏翔仁ウデンバ！「ユースからのいい選手で支えるのが強いチーム」(サッカーマガジンWeb)",
+      "summary": "天皇杯JFA第106回全日本サッカー選手権は1月1日の決勝で、鹿島アントラーズが新時代を告げるような優勝を遂げた。その象徴的な存在が元砂晏翔仁ウデンバ。大きなポテンシャルを持つ17歳のセンターバックが",
+      "link": "https://news.yahoo.co.jp/articles/72448e3a783f3911a9a2f039410dcf51b2e4a7c3?source=rss",
+      "pubDate": "2027-01-01T12:33:39.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "antlers"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/72448e3a783f3911a9a2f039410dcf51b2e4a7c3?source=rss"
+        }
+      ]
+    },
     {
       "title": "【鹿島】納得のMVPは早川友基！「一森選手もかなり止めていて難しい試合だった」と緊迫の120分を作り上げた敵をも称える(サッカーマガジンWeb)",
       "summary": "2027年最初の歓喜は、鹿島アントラーズ！ 1月1日の天皇杯JFA第106回全日本サッカー選手権決勝で、鹿島がガンバ大阪を完封、PK戦の末に、通算22個目のタイトルを手にした。PK戦でも1人を止めた早",
@@ -102,8 +283,8 @@
       "summary": "＜天皇杯：鹿島0（4PK3）0G大阪＞◇決勝◇1日◇MUFG国立 日本サッカー協会（JFA）宮本恒靖会長（49）が15年ぶりの皇后杯と天皇杯の決勝元日開催に手応えを口にした。「できれば続けていきたい」",
       "link": "https://news.yahoo.co.jp/articles/2a601cfb4d19db2cc4637bff6e9584121b1fa465?source=rss",
       "pubDate": "2027-01-01T10:58:35.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
       "teams": [
         "antlers",
         "gamba"
@@ -111,8 +292,8 @@
       "topics": [],
       "sources": [
         {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/2a601cfb4d19db2cc4637bff6e9584121b1fa465?source=rss"
         }
       ]
@@ -177,16 +358,16 @@
       "summary": "＜天皇杯：鹿島0（4PK3）0G大阪＞◇決勝◇1日◇MUFG国立 ガンバ大阪があと1歩で11大会ぶりの優勝を逃した。0－0からのPK戦の末に鹿島アントラーズに敗戦。選手時代に4度の天皇杯制覇を経験した",
       "link": "https://news.yahoo.co.jp/articles/f72fb6b26f9d8b525d83d91e41319089ede87ffd?source=rss",
       "pubDate": "2027-01-01T10:38:46.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
       "teams": [
         "gamba"
       ],
       "topics": [],
       "sources": [
         {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/f72fb6b26f9d8b525d83d91e41319089ede87ffd?source=rss"
         }
       ]
@@ -196,8 +377,8 @@
       "summary": "＜天皇杯：鹿島0（4PK3）0G大阪＞◇決勝◇1日◇MUFG国立 日本代表と28年ロサンゼルス五輪代表を兼任する大岩剛監督（54）が「27年仕事始め」で決勝を視察した。「試合を見ると気が引き締まる」と",
       "link": "https://news.yahoo.co.jp/articles/9c8a53b93dca016835d7d4f675798d91fea7e98a?source=rss",
       "pubDate": "2027-01-01T10:36:47.000Z",
-      "source": "Yahoo!ニュース スポーツ",
-      "sourceId": "yahoo-sports",
+      "source": "日刊スポーツ（Yahoo!ニュース経由）",
+      "sourceId": "yahoo-nikkansports",
       "teams": [
         "antlers",
         "gamba"
@@ -208,8 +389,8 @@
       ],
       "sources": [
         {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
+          "name": "日刊スポーツ（Yahoo!ニュース経由）",
+          "sourceId": "yahoo-nikkansports",
           "link": "https://news.yahoo.co.jp/articles/9c8a53b93dca016835d7d4f675798d91fea7e98a?source=rss"
         }
       ]
@@ -2765,6 +2946,23 @@
       ]
     },
     {
+      "title": "山形が横内昭展氏→樹森大介氏への監督交代を発表「高い基準で日常を変えていき、勝利を掴み取ります」",
+      "summary": "モンテディオ山形は27日、横内昭展監督(59)との契約を解除したことを発表した。また、後任として樹森大介氏(49)が新たに監督に就任することも併せて報告。Jリーグ登録手続きの完了次第、来年2月21日のJ2第23節・テゲバジャーロ宮崎戦から指…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465928-465928-fl",
+      "pubDate": "2026-12-27T03:53:00.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465928-465928-fl"
+        }
+      ]
+    },
+    {
       "title": "｢ご期待に応える結果を…｣モンテディオ山形、横内昭展監督との契約を解除。後任は水戸ホーリーホック元指揮官の樹森大介氏",
       "summary": "J2リーグのモンテディオ山形は27日、横内昭展監督との契約を解除し、2026年に水戸ホーリーホックを率いていた樹森大介監督が就任したことを発表した。クラブ公式サイトで伝えられている。",
       "link": "https://www.footballchannel.jp/2026/12/27/post1064524/",
@@ -2800,25 +2998,6 @@
           "name": "ゲキサカ（国内サッカー）",
           "sourceId": "gekisaka-domestic",
           "link": "https://web.gekisaka.jp/news/soccer/detail/?465924-465924-fl"
-        }
-      ]
-    },
-    {
-      "title": "「なにこれ」「個人的No.1」「モデルが反則」清水の限定ユニフォームに好評の声",
-      "summary": "清水エスパルスは25日、今季の3試合限定で着用する「2026/27オーセンティックユニフォーム(Limited)」のデザインを発表した。数量限定での販売となり、先行予約期間中に完売した場合は販売終了となる。 今回のリミテッドユニフォームは「…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465923-465923-fl",
-      "pubDate": "2026-12-27T00:56:00.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [
-        "s-pulse"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465923-465923-fl"
         }
       ]
     },
