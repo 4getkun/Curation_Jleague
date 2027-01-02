@@ -1,7 +1,24 @@
 {
-  "generatedAt": "2027-01-01T19:13:20.118Z",
-  "count": 714,
+  "generatedAt": "2027-01-02T00:50:25.840Z",
+  "count": 715,
   "items": [
+    {
+      "title": "Jリーグのハプニングを英国特集 川に転落→ビショ濡れ…珍事に栄誉「インパクトを残した」",
+      "summary": "",
+      "link": "https://www.football-zone.net/archives/693406",
+      "pubDate": "2027-01-01T21:30:00.000Z",
+      "source": "FOOTBALL ZONE",
+      "sourceId": "football-zone",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "FOOTBALL ZONE",
+          "sourceId": "football-zone",
+          "link": "https://www.football-zone.net/archives/693406"
+        }
+      ]
+    },
     {
       "title": "G大阪 ヨルダン代表DFヤザン獲得が濃厚 2年連続Kリーグベスト11(スポニチアネックス)",
       "summary": "G大阪が新戦力としてFCソウルのヨルダン代表DFヤザン・アルアラブ（30）の獲得に乗り出していることが1日、分かった。完全移籍で交渉は細部を詰める段階という。【写真あり】植中朝日「自分の技術不足です」",
@@ -2610,6 +2627,27 @@
       ]
     },
     {
+      "title": "「世界初!?」「聞いたことない」「新パターンすぎる」清武功暉に関するリリースに反響",
+      "summary": "おこしやす京都ACは27日、選手兼監督のFW清武功暉(35)が2026シーズンをもって監督を退任し、今後は選手専任として活動することを発表した。 大分トリニータの元日本代表MF清武弘嗣を兄に持つ同選手は、2013年にサガン鳥栖でプロキャリア…",
+      "link": "https://web.gekisaka.jp/news/soccer/detail/?465954-465954-fl",
+      "pubDate": "2026-12-27T12:10:00.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [
+        "sanga"
+      ],
+      "topics": [
+        "national-team"
+      ],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/soccer/detail/?465954-465954-fl"
+        }
+      ]
+    },
+    {
       "title": "【天皇杯】Vに王手！G大阪MF鈴木徳真「今回は僕が勝った」前橋育英高同期の柏の司令塔封じた(日刊スポーツ)",
       "summary": "＜天皇杯：柏1－3G大阪＞◇27日◇準決勝◇埼玉スタジアム ガンバ大阪が、FWデニス・ヒュメットの2得点などで柏レイソルを3－1で下した。MF鈴木徳真が、柏のキーマン小泉佳穂を封じた。11大会ぶりの優",
       "link": "https://news.yahoo.co.jp/articles/99d1ff6a0fcb200ff031cb4c8abcd5f3c433aebd?source=rss",
@@ -2925,6 +2963,23 @@
       ]
     },
     {
+      "title": "群馬DF大畑隆也が一般女性と結婚「どんなときでも笑顔で隣にいてくれる彼女と、これからの人生を共に」",
+      "summary": "ザスパ群馬は27日、DF大畑隆也(29)が一般女性と入籍したことを発表した。 大畑は前橋育英高から日本体育大、テゲバジャーロ宮崎、カターレ富山を経て2024年に群馬へ加入。今季J3リーグでは開幕から22試合連続でスタメン出場している。 クラ…",
+      "link": "https://web.gekisaka.jp/news/jleague/detail/?465929-465929-fl",
+      "pubDate": "2026-12-27T05:11:00.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [],
+      "topics": [],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/jleague/detail/?465929-465929-fl"
+        }
+      ]
+    },
+    {
       "title": "【山形】横内昭展監督を解任、新監督に樹森大介氏が就任 10月下旬に水戸を解任されたばかり(日刊スポーツ)",
       "summary": "J2モンテディオ山形は27日、横内昭展監督（59）との契約を解除し、新監督には10月下旬に水戸を解任された樹森大介氏（49）が就任すると発表した。【写真】山形の新監督 今季J2で16位と下位に低迷。そ",
       "link": "https://news.yahoo.co.jp/articles/3a463fd712b0eed1d873cd9fb174da922823a908?source=rss",
@@ -2946,23 +3001,6 @@
       ]
     },
     {
-      "title": "山形が横内昭展氏→樹森大介氏への監督交代を発表「高い基準で日常を変えていき、勝利を掴み取ります」",
-      "summary": "モンテディオ山形は27日、横内昭展監督(59)との契約を解除したことを発表した。また、後任として樹森大介氏(49)が新たに監督に就任することも併せて報告。Jリーグ登録手続きの完了次第、来年2月21日のJ2第23節・テゲバジャーロ宮崎戦から指…",
-      "link": "https://web.gekisaka.jp/news/jleague/detail/?465928-465928-fl",
-      "pubDate": "2026-12-27T03:53:00.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [],
-      "topics": [],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/jleague/detail/?465928-465928-fl"
-        }
-      ]
-    },
-    {
       "title": "｢ご期待に応える結果を…｣モンテディオ山形、横内昭展監督との契約を解除。後任は水戸ホーリーホック元指揮官の樹森大介氏",
       "summary": "J2リーグのモンテディオ山形は27日、横内昭展監督との契約を解除し、2026年に水戸ホーリーホックを率いていた樹森大介監督が就任したことを発表した。クラブ公式サイトで伝えられている。",
       "link": "https://www.footballchannel.jp/2026/12/27/post1064524/",
@@ -2978,26 +3016,6 @@
           "name": "フットボールチャンネル",
           "sourceId": "footballchannel",
           "link": "https://www.footballchannel.jp/2026/12/27/post1064524/"
-        }
-      ]
-    },
-    {
-      "title": "岡崎慎司氏「本当に感謝」引退試合の地上波生中継が決定",
-      "summary": "テレビ静岡(フジテレビ系列)は26日、元日本代表FW岡崎慎司氏の引退試合について、地上波生中継が決定したことを発表した。 引退試合は2027年1月16日(土)13時からIAIスタジアム日本平で開催。テレしずのほか、DAZNでもライブ配信され…",
-      "link": "https://web.gekisaka.jp/news/soccer/detail/?465924-465924-fl",
-      "pubDate": "2026-12-27T01:59:09.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [],
-      "topics": [
-        "national-team",
-        "retirement"
-      ],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/soccer/detail/?465924-465924-fl"
         }
       ]
     },
