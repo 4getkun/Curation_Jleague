@@ -1,7 +1,26 @@
 {
-  "generatedAt": "2027-01-02T14:42:22.025Z",
-  "count": 716,
+  "generatedAt": "2027-01-02T19:46:00.400Z",
+  "count": 717,
   "items": [
+    {
+      "title": "「NEW BALANCE CUP 2027 IN TOKINOSUMIKA」が1月3日開幕!昌平、滝川二、桐光学園、旭川実、東福岡などが”裏選手権”優勝を争う(ゲキサカ)",
+      "summary": "「NEW BALANCE CUP 2027 IN TOKINOSUMIKA」(通称:裏選手権)が1月3日から1月6日まで静岡県の時之栖スポーツセンター(裾野グラウンド・うさぎ島グラウンド ほか)で開催",
+      "link": "https://news.yahoo.co.jp/articles/00c320daafd0b4d3cbe7165bf4451807af3ac198?source=rss",
+      "pubDate": "2027-01-02T17:39:02.000Z",
+      "source": "Yahoo!ニュース スポーツ",
+      "sourceId": "yahoo-sports",
+      "teams": [
+        "avispa"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "Yahoo!ニュース スポーツ",
+          "sourceId": "yahoo-sports",
+          "link": "https://news.yahoo.co.jp/articles/00c320daafd0b4d3cbe7165bf4451807af3ac198?source=rss"
+        }
+      ]
+    },
     {
       "title": "憧れの背中を追いかけた3年間…岡山学芸館GK山田聡甫、得意のPKストップ披露も叶わなかった日本一の夢(ゲキサカ)",
       "summary": "[1.2 選手権3回戦 尚志高 3-1 岡山学芸館高 埼スタ] 4年前、岡山学芸館高(岡山)を岡山県勢初の全国制覇に導いたGK平塚仁(現・明治大)。当時2年生だった守護神に憧れて岡山学芸館の門を叩いた",
@@ -2848,6 +2867,26 @@
       ]
     },
     {
+      "title": "絶好調G大阪、公式戦6連勝で天皇杯決勝へ!! ヒュメット&ジェバリの強烈Wエースで柏を3発粉砕",
+      "summary": "[12.27 天皇杯準決勝 柏 1-3 G大阪 埼玉] 第106回天皇杯は27日、準決勝を行い、ガンバ大阪が柏レイソルを3-1で破った。WエースのFWデニス・ヒュメットとFWイッサム・ジェバリがまたも揃い踏みし、天皇杯4回戦・浦和戦(○2-…",
+      "link": "https://web.gekisaka.jp/news/emperorscup/detail/?465934-465934-fl",
+      "pubDate": "2026-12-27T10:01:33.000Z",
+      "source": "ゲキサカ（国内サッカー）",
+      "sourceId": "gekisaka-domestic",
+      "teams": [
+        "gamba",
+        "reysol"
+      ],
+      "topics": [],
+      "sources": [
+        {
+          "name": "ゲキサカ（国内サッカー）",
+          "sourceId": "gekisaka-domestic",
+          "link": "https://web.gekisaka.jp/news/emperorscup/detail/?465934-465934-fl"
+        }
+      ]
+    },
+    {
       "title": "G大阪に「最高のパートナー」誕生！ 公式戦6連勝で8発量産…助っ人2トップが躍動「化学反応が起きている」",
       "summary": "",
       "link": "https://www.football-zone.net/archives/692697",
@@ -2956,31 +2995,6 @@
           "name": "Yahoo!ニュース スポーツ",
           "sourceId": "yahoo-sports",
           "link": "https://news.yahoo.co.jp/articles/ded2e5b11f72244eda153ecb03ac56d87d71efaa?source=rss"
-        }
-      ]
-    },
-    {
-      "title": "絶好調G大阪、公式戦6連勝で天皇杯決勝へ!! ヒュメット&ジェバリの強烈Wエースで柏を3発粉砕",
-      "summary": "[12.27 天皇杯準決勝 柏 1-3 G大阪 埼玉] 第106回天皇杯は27日、準決勝を行い、ガンバ大阪が柏レイソルを3-1で破った。WエースのFWデニス・ヒュメットとFWイッサム・ジェバリがまたも揃い踏みし、天皇杯4回戦・浦和戦(○2-…",
-      "link": "https://web.gekisaka.jp/news/emperorscup/detail/?465934-465934-fl",
-      "pubDate": "2026-12-27T06:04:02.000Z",
-      "source": "ゲキサカ（国内サッカー）",
-      "sourceId": "gekisaka-domestic",
-      "teams": [
-        "gamba",
-        "reysol"
-      ],
-      "topics": [],
-      "sources": [
-        {
-          "name": "ゲキサカ（国内サッカー）",
-          "sourceId": "gekisaka-domestic",
-          "link": "https://web.gekisaka.jp/news/emperorscup/detail/?465934-465934-fl"
-        },
-        {
-          "name": "Yahoo!ニュース スポーツ",
-          "sourceId": "yahoo-sports",
-          "link": "https://news.yahoo.co.jp/articles/c2a6681472ce664595e9119e245d0a49431b7f1a?source=rss"
         }
       ]
     },
